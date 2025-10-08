@@ -1,0 +1,1772 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon May 26 14:27:18 2025
+# Process ID: 1676
+# Current directory: C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.runs/synth_1
+# Command line: vivado.exe -log design_1_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_wrapper.tcl
+# Log file: C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.runs/synth_1/design_1_wrapper.vds
+# Journal file: C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source design_1_wrapper.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Vivado/2018.3/data/ip'.
+add_files: Time (s): cpu = 00:00:02 ; elapsed = 00:00:29 . Memory (MB): peak = 403.770 ; gain = 84.895
+Command: synth_design -top design_1_wrapper -part xc7z010clg400-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z010'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 14268 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 546.465 ; gain = 137.961
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_wrapper' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.v:12]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.v:21]
+INFO: [Synth 8-6157] synthesizing module 'design_1' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/synth/design_1.v:13]
+INFO: [Synth 8-6157] synthesizing module 'design_1_EXE_Stage_0_0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_EXE_Stage_0_0/synth/design_1_EXE_Stage_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'EXE_Stage' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:2]
+INFO: [Synth 8-6157] synthesizing module 'Mux4to1' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Mux4to1.v:1]
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Mux4to1' (1#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Mux4to1.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Val2Generate' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Val2Generate.v:1]
+WARNING: [Synth 8-567] referenced signal 'immed_8' should be on the sensitivity list [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Val2Generate.v:17]
+WARNING: [Synth 8-567] referenced signal 'rotate_imm' should be on the sensitivity list [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Val2Generate.v:17]
+WARNING: [Synth 8-567] referenced signal 'shift' should be on the sensitivity list [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Val2Generate.v:17]
+WARNING: [Synth 8-567] referenced signal 'shift_imm' should be on the sensitivity list [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Val2Generate.v:17]
+INFO: [Synth 8-6155] done synthesizing module 'Val2Generate' (2#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Val2Generate.v:1]
+INFO: [Synth 8-6157] synthesizing module 'ALU' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/ALU.v:1]
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'ALU' (3#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/ALU.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Adder' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Adder.v:1]
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Adder' (4#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Adder.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'EXE_Stage' (5#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_EXE_Stage_0_0' (6#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_EXE_Stage_0_0/synth/design_1_EXE_Stage_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'design_1_EXE_Stage_Reg_0_0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_EXE_Stage_Reg_0_0/synth/design_1_EXE_Stage_Reg_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'EXE_Stage_Reg' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage_Reg.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'EXE_Stage_Reg' (7#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage_Reg.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_EXE_Stage_Reg_0_0' (8#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_EXE_Stage_Reg_0_0/synth/design_1_EXE_Stage_Reg_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'design_1_ForwardingUnit_0_0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ForwardingUnit_0_0/synth/design_1_ForwardingUnit_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'ForwardingUnit' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/new/ForwardingUnit.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'ForwardingUnit' (9#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/new/ForwardingUnit.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_ForwardingUnit_0_0' (10#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ForwardingUnit_0_0/synth/design_1_ForwardingUnit_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'design_1_HazardUnit_0_0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_HazardUnit_0_0/synth/design_1_HazardUnit_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'HazardUnit' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/HazardUnit.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'HazardUnit' (11#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/HazardUnit.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_HazardUnit_0_0' (12#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_HazardUnit_0_0/synth/design_1_HazardUnit_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'design_1_ID_Stage_0_0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ID_Stage_0_0/synth/design_1_ID_Stage_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'ID_Stage' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/ID_Stage.v:2]
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'ControlUnit' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/ControlUnit.v:1]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/ControlUnit.v:32]
+INFO: [Synth 8-6155] done synthesizing module 'ControlUnit' (13#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/ControlUnit.v:1]
+INFO: [Synth 8-6157] synthesizing module 'ConditionCheck' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/ConditionCheck.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'ConditionCheck' (14#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/ConditionCheck.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Mux2to1' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Mux2to1.v:1]
+	Parameter N bound to: 9 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Mux2to1' (15#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Mux2to1.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Mux2to1__parameterized0' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Mux2to1.v:1]
+	Parameter N bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Mux2to1__parameterized0' (15#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Mux2to1.v:1]
+INFO: [Synth 8-6157] synthesizing module 'RegisterFile' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/RegFile.v:1]
+	Parameter WORD_LEN bound to: 32 - type: integer 
+	Parameter WORD_COUNT bound to: 16 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'RegisterFile' (16#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/RegFile.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'ID_Stage' (17#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/ID_Stage.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_ID_Stage_0_0' (18#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ID_Stage_0_0/synth/design_1_ID_Stage_0_0.v:58]
+WARNING: [Synth 8-350] instance 'ID_Stage_0' of module 'design_1_ID_Stage_0_0' requires 34 connections, but only 30 given [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/synth/design_1.v:151]
+INFO: [Synth 8-6157] synthesizing module 'design_1_ID_Stage_Reg_0_0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ID_Stage_Reg_0_0/synth/design_1_ID_Stage_Reg_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'ID_Stage_Reg' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/ID_Stage_Reg.v:2]
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'ID_Stage_Reg' (19#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/ID_Stage_Reg.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_ID_Stage_Reg_0_0' (20#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ID_Stage_Reg_0_0/synth/design_1_ID_Stage_Reg_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'design_1_IF_Stage_0_0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_IF_Stage_0_0/synth/design_1_IF_Stage_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'IF_Stage' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/IF_Stage.v:1]
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'Adder__parameterized0' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Adder.v:1]
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Adder__parameterized0' (20#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Adder.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Mux2to1__parameterized1' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Mux2to1.v:1]
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Mux2to1__parameterized1' (20#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Mux2to1.v:1]
+INFO: [Synth 8-6157] synthesizing module 'RegisterPosEdge' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/RegisterPosEdge.v:1]
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'RegisterPosEdge' (21#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/RegisterPosEdge.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'IF_Stage' (22#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/IF_Stage.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_IF_Stage_0_0' (23#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_IF_Stage_0_0/synth/design_1_IF_Stage_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'design_1_IF_Stage_Reg_0_0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_IF_Stage_Reg_0_0/synth/design_1_IF_Stage_Reg_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'IF_Stage_Reg' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/IF_Stage_Reg.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'IF_Stage_Reg' (24#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/IF_Stage_Reg.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_IF_Stage_Reg_0_0' (25#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_IF_Stage_Reg_0_0/synth/design_1_IF_Stage_Reg_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'design_1_MEM_Stage_Reg_0_0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_MEM_Stage_Reg_0_0/synth/design_1_MEM_Stage_Reg_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'MEM_Stage_Reg' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/MEM_Stage_Reg.v:2]
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'MEM_Stage_Reg' (26#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/MEM_Stage_Reg.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_MEM_Stage_Reg_0_0' (27#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_MEM_Stage_Reg_0_0/synth/design_1_MEM_Stage_Reg_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'design_1_StatusRegister_0_0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_StatusRegister_0_0/synth/design_1_StatusRegister_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'StatusRegister' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/StatusRegister.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'StatusRegister' (28#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/StatusRegister.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_StatusRegister_0_0' (29#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_StatusRegister_0_0/synth/design_1_StatusRegister_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'design_1_WB_Stage_0_0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_WB_Stage_0_0/synth/design_1_WB_Stage_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'WB_Stage' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/WB_Stage.v:2]
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'Mux2to1__parameterized2' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Mux2to1.v:1]
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Mux2to1__parameterized2' (29#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Mux2to1.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'WB_Stage' (30#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/WB_Stage.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_WB_Stage_0_0' (31#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_WB_Stage_0_0/synth/design_1_WB_Stage_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'design_1_debouncer_0_0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_debouncer_0_0/synth/design_1_debouncer_0_0.v:58]
+INFO: [Synth 8-638] synthesizing module 'debouncer' [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/debouncer.vhd:20]
+	Parameter DEBNC_CLOCKS bound to: 65536 - type: integer 
+	Parameter PORT_WIDTH bound to: 1 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'debouncer' (32#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/debouncer.vhd:20]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_debouncer_0_0' (33#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_debouncer_0_0/synth/design_1_debouncer_0_0.v:58]
+INFO: [Synth 8-638] synthesizing module 'design_1_dist_mem_gen_0_0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_dist_mem_gen_0_0/synth/design_1_dist_mem_gen_0_0.vhd:66]
+	Parameter C_FAMILY bound to: zynq - type: string 
+	Parameter C_ADDR_WIDTH bound to: 13 - type: integer 
+	Parameter C_DEFAULT_DATA bound to: 0 - type: string 
+	Parameter C_DEPTH bound to: 8192 - type: integer 
+	Parameter C_HAS_CLK bound to: 0 - type: integer 
+	Parameter C_HAS_D bound to: 0 - type: integer 
+	Parameter C_HAS_DPO bound to: 0 - type: integer 
+	Parameter C_HAS_DPRA bound to: 0 - type: integer 
+	Parameter C_HAS_I_CE bound to: 0 - type: integer 
+	Parameter C_HAS_QDPO bound to: 0 - type: integer 
+	Parameter C_HAS_QDPO_CE bound to: 0 - type: integer 
+	Parameter C_HAS_QDPO_CLK bound to: 0 - type: integer 
+	Parameter C_HAS_QDPO_RST bound to: 0 - type: integer 
+	Parameter C_HAS_QDPO_SRST bound to: 0 - type: integer 
+	Parameter C_HAS_QSPO bound to: 0 - type: integer 
+	Parameter C_HAS_QSPO_CE bound to: 0 - type: integer 
+	Parameter C_HAS_QSPO_RST bound to: 0 - type: integer 
+	Parameter C_HAS_QSPO_SRST bound to: 0 - type: integer 
+	Parameter C_HAS_SPO bound to: 1 - type: integer 
+	Parameter C_HAS_WE bound to: 0 - type: integer 
+	Parameter C_MEM_INIT_FILE bound to: design_1_dist_mem_gen_0_0.mif - type: string 
+	Parameter C_ELABORATION_DIR bound to: ./ - type: string 
+	Parameter C_MEM_TYPE bound to: 0 - type: integer 
+	Parameter C_PIPELINE_STAGES bound to: 0 - type: integer 
+	Parameter C_QCE_JOINED bound to: 0 - type: integer 
+	Parameter C_QUALIFY_WE bound to: 0 - type: integer 
+	Parameter C_READ_MIF bound to: 1 - type: integer 
+	Parameter C_REG_A_D_INPUTS bound to: 0 - type: integer 
+	Parameter C_REG_DPRA_INPUT bound to: 0 - type: integer 
+	Parameter C_SYNC_ENABLE bound to: 1 - type: integer 
+	Parameter C_WIDTH bound to: 32 - type: integer 
+	Parameter C_PARSER_TYPE bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'dist_mem_gen_v8_0_12' declared at 'c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ipshared/d46a/hdl/dist_mem_gen_v8_0_vhsyn_rfs.vhd:3237' bound to instance 'U0' of component 'dist_mem_gen_v8_0_12' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_dist_mem_gen_0_0/synth/design_1_dist_mem_gen_0_0.vhd:132]
+INFO: [Synth 8-256] done synthesizing module 'design_1_dist_mem_gen_0_0' (37#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_dist_mem_gen_0_0/synth/design_1_dist_mem_gen_0_0.vhd:66]
+INFO: [Synth 8-638] synthesizing module 'design_1_dist_mem_gen_2_0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_dist_mem_gen_2_0/synth/design_1_dist_mem_gen_2_0.vhd:69]
+	Parameter C_FAMILY bound to: zynq - type: string 
+	Parameter C_ADDR_WIDTH bound to: 13 - type: integer 
+	Parameter C_DEFAULT_DATA bound to: 0 - type: string 
+	Parameter C_DEPTH bound to: 8192 - type: integer 
+	Parameter C_HAS_CLK bound to: 1 - type: integer 
+	Parameter C_HAS_D bound to: 1 - type: integer 
+	Parameter C_HAS_DPO bound to: 0 - type: integer 
+	Parameter C_HAS_DPRA bound to: 0 - type: integer 
+	Parameter C_HAS_I_CE bound to: 0 - type: integer 
+	Parameter C_HAS_QDPO bound to: 0 - type: integer 
+	Parameter C_HAS_QDPO_CE bound to: 0 - type: integer 
+	Parameter C_HAS_QDPO_CLK bound to: 0 - type: integer 
+	Parameter C_HAS_QDPO_RST bound to: 0 - type: integer 
+	Parameter C_HAS_QDPO_SRST bound to: 0 - type: integer 
+	Parameter C_HAS_QSPO bound to: 0 - type: integer 
+	Parameter C_HAS_QSPO_CE bound to: 0 - type: integer 
+	Parameter C_HAS_QSPO_RST bound to: 0 - type: integer 
+	Parameter C_HAS_QSPO_SRST bound to: 0 - type: integer 
+	Parameter C_HAS_SPO bound to: 1 - type: integer 
+	Parameter C_HAS_WE bound to: 1 - type: integer 
+	Parameter C_MEM_INIT_FILE bound to: no_coe_file_loaded - type: string 
+	Parameter C_ELABORATION_DIR bound to: ./ - type: string 
+	Parameter C_MEM_TYPE bound to: 1 - type: integer 
+	Parameter C_PIPELINE_STAGES bound to: 0 - type: integer 
+	Parameter C_QCE_JOINED bound to: 0 - type: integer 
+	Parameter C_QUALIFY_WE bound to: 0 - type: integer 
+	Parameter C_READ_MIF bound to: 0 - type: integer 
+	Parameter C_REG_A_D_INPUTS bound to: 0 - type: integer 
+	Parameter C_REG_DPRA_INPUT bound to: 0 - type: integer 
+	Parameter C_SYNC_ENABLE bound to: 1 - type: integer 
+	Parameter C_WIDTH bound to: 32 - type: integer 
+	Parameter C_PARSER_TYPE bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'dist_mem_gen_v8_0_12' declared at 'c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ipshared/d46a/hdl/dist_mem_gen_v8_0_vhsyn_rfs.vhd:3237' bound to instance 'U0' of component 'dist_mem_gen_v8_0_12' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_dist_mem_gen_2_0/synth/design_1_dist_mem_gen_2_0.vhd:135]
+INFO: [Synth 8-256] done synthesizing module 'design_1_dist_mem_gen_2_0' (39#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_dist_mem_gen_2_0/synth/design_1_dist_mem_gen_2_0.vhd:69]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/synth/design_1.v:279]
+INFO: [Synth 8-6157] synthesizing module 'design_1_ila_0_0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:84]
+INFO: [Synth 8-6157] synthesizing module 'CFGLUT5' [D:/Vivado/2018.3/scripts/rt/data/unisim_comp.v:1005]
+INFO: [Synth 8-6155] done synthesizing module 'CFGLUT5' (47#1) [D:/Vivado/2018.3/scripts/rt/data/unisim_comp.v:1005]
+INFO: [Synth 8-6157] synthesizing module 'CARRY4' [D:/Vivado/2018.3/scripts/rt/data/unisim_comp.v:968]
+INFO: [Synth 8-6155] done synthesizing module 'CARRY4' (48#1) [D:/Vivado/2018.3/scripts/rt/data/unisim_comp.v:968]
+INFO: [Synth 8-6157] synthesizing module 'SRLC32E' [D:/Vivado/2018.3/scripts/rt/data/unisim_comp.v:51849]
+INFO: [Synth 8-6155] done synthesizing module 'SRLC32E' (58#1) [D:/Vivado/2018.3/scripts/rt/data/unisim_comp.v:51849]
+INFO: [Synth 8-6157] synthesizing module 'SRL16E' [D:/Vivado/2018.3/scripts/rt/data/unisim_comp.v:51699]
+INFO: [Synth 8-6155] done synthesizing module 'SRL16E' (60#1) [D:/Vivado/2018.3/scripts/rt/data/unisim_comp.v:51699]
+INFO: [Synth 8-6157] synthesizing module 'SRLC16E' [D:/Vivado/2018.3/scripts/rt/data/unisim_comp.v:51788]
+INFO: [Synth 8-6155] done synthesizing module 'SRLC16E' (62#1) [D:/Vivado/2018.3/scripts/rt/data/unisim_comp.v:51788]
+INFO: [Synth 8-6157] synthesizing module 'FDRE' [D:/Vivado/2018.3/scripts/rt/data/unisim_comp.v:3971]
+INFO: [Synth 8-6155] done synthesizing module 'FDRE' (67#1) [D:/Vivado/2018.3/scripts/rt/data/unisim_comp.v:3971]
+WARNING: [Synth 8-350] instance 'inst' of module 'ila_v6_2_8_ila' requires 1033 connections, but only 1027 given [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+WARNING: [Synth 8-3848] Net sl_iport0 in module/entity design_1_ila_0_0 does not have driver. [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:112]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_ila_0_0' (85#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:84]
+INFO: [Synth 8-6157] synthesizing module 'design_1_vio_0_0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_vio_0_0/synth/design_1_vio_0_0.v:59]
+WARNING: [Synth 8-3848] Net sl_iport0 in module/entity design_1_vio_0_0 does not have driver. [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_vio_0_0/synth/design_1_vio_0_0.v:71]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_vio_0_0' (90#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_vio_0_0/synth/design_1_vio_0_0.v:59]
+INFO: [Synth 8-6157] synthesizing module 'design_1_xlconstant_0_0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_xlconstant_0_0/synth/design_1_xlconstant_0_0.v:57]
+INFO: [Synth 8-6157] synthesizing module 'xlconstant_v1_1_5_xlconstant' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ipshared/4649/hdl/xlconstant_v1_1_vl_rfs.v:23]
+	Parameter CONST_VAL bound to: 0 - type: integer 
+	Parameter CONST_WIDTH bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'xlconstant_v1_1_5_xlconstant' (91#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ipshared/4649/hdl/xlconstant_v1_1_vl_rfs.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_xlconstant_0_0' (92#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_xlconstant_0_0/synth/design_1_xlconstant_0_0.v:57]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/synth/design_1.v:294]
+INFO: [Synth 8-6157] synthesizing module 'design_1_xlconstant_1_0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_xlconstant_1_0/synth/design_1_xlconstant_1_0.v:57]
+INFO: [Synth 8-6157] synthesizing module 'xlconstant_v1_1_5_xlconstant__parameterized0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ipshared/4649/hdl/xlconstant_v1_1_vl_rfs.v:23]
+	Parameter CONST_VAL bound to: 1 - type: integer 
+	Parameter CONST_WIDTH bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'xlconstant_v1_1_5_xlconstant__parameterized0' (92#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ipshared/4649/hdl/xlconstant_v1_1_vl_rfs.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_xlconstant_1_0' (93#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_xlconstant_1_0/synth/design_1_xlconstant_1_0.v:57]
+WARNING: [Synth 8-350] instance 'xlconstant_1' of module 'design_1_xlconstant_1_0' requires 1 connections, but only 0 given [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/synth/design_1.v:294]
+INFO: [Synth 8-6157] synthesizing module 'design_1_xlslice_0_0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_xlslice_0_0/synth/design_1_xlslice_0_0.v:57]
+INFO: [Synth 8-6157] synthesizing module 'xlslice_v1_0_1_xlslice' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ipshared/f3db/hdl/xlslice_v1_0_vl_rfs.v:13]
+	Parameter DIN_WIDTH bound to: 32 - type: integer 
+	Parameter DIN_FROM bound to: 12 - type: integer 
+	Parameter DIN_TO bound to: 0 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'xlslice_v1_0_1_xlslice' (94#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ipshared/f3db/hdl/xlslice_v1_0_vl_rfs.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_xlslice_0_0' (95#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_xlslice_0_0/synth/design_1_xlslice_0_0.v:57]
+INFO: [Synth 8-6157] synthesizing module 'design_1_xlslice_1_0' [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_xlslice_1_0/synth/design_1_xlslice_1_0.v:57]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_xlslice_1_0' (96#1) [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_xlslice_1_0/synth/design_1_xlslice_1_0.v:57]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'vio_0'. This will prevent further optimization [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/synth/design_1.v:289]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'HazardUnit_0'. This will prevent further optimization [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/synth/design_1.v:140]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'ForwardingUnit_0'. This will prevent further optimization [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/synth/design_1.v:130]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'ID_Stage_0'. This will prevent further optimization [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/synth/design_1.v:151]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'ila_0'. This will prevent further optimization [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/synth/design_1.v:279]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'debouncer_0'. This will prevent further optimization [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/synth/design_1.v:266]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'WB_Stage_0'. This will prevent further optimization [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/synth/design_1.v:255]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'StatusRegister_0'. This will prevent further optimization [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/synth/design_1.v:249]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'MEM_Stage_Reg_0'. This will prevent further optimization [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/synth/design_1.v:235]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'IF_Stage_Reg_0'. This will prevent further optimization [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/synth/design_1.v:226]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'IF_Stage_0'. This will prevent further optimization [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/synth/design_1.v:218]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'ID_Stage_Reg_0'. This will prevent further optimization [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/synth/design_1.v:182]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'EXE_Stage_Reg_0'. This will prevent further optimization [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/synth/design_1.v:114]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'EXE_Stage_0'. This will prevent further optimization [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/synth/design_1.v:94]
+INFO: [Synth 8-6155] done synthesizing module 'design_1' (97#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/synth/design_1.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_wrapper' (98#1) [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.v:12]
+WARNING: [Synth 8-3331] design xlslice_v1_0_1_xlslice has unconnected port Din[31]
+WARNING: [Synth 8-3331] design xlslice_v1_0_1_xlslice has unconnected port Din[30]
+WARNING: [Synth 8-3331] design xlslice_v1_0_1_xlslice has unconnected port Din[29]
+WARNING: [Synth 8-3331] design xlslice_v1_0_1_xlslice has unconnected port Din[28]
+WARNING: [Synth 8-3331] design xlslice_v1_0_1_xlslice has unconnected port Din[27]
+WARNING: [Synth 8-3331] design xlslice_v1_0_1_xlslice has unconnected port Din[26]
+WARNING: [Synth 8-3331] design xlslice_v1_0_1_xlslice has unconnected port Din[25]
+WARNING: [Synth 8-3331] design xlslice_v1_0_1_xlslice has unconnected port Din[24]
+WARNING: [Synth 8-3331] design xlslice_v1_0_1_xlslice has unconnected port Din[23]
+WARNING: [Synth 8-3331] design xlslice_v1_0_1_xlslice has unconnected port Din[22]
+WARNING: [Synth 8-3331] design xlslice_v1_0_1_xlslice has unconnected port Din[21]
+WARNING: [Synth 8-3331] design xlslice_v1_0_1_xlslice has unconnected port Din[20]
+WARNING: [Synth 8-3331] design xlslice_v1_0_1_xlslice has unconnected port Din[19]
+WARNING: [Synth 8-3331] design xlslice_v1_0_1_xlslice has unconnected port Din[18]
+WARNING: [Synth 8-3331] design xlslice_v1_0_1_xlslice has unconnected port Din[17]
+WARNING: [Synth 8-3331] design xlslice_v1_0_1_xlslice has unconnected port Din[16]
+WARNING: [Synth 8-3331] design xlslice_v1_0_1_xlslice has unconnected port Din[15]
+WARNING: [Synth 8-3331] design xlslice_v1_0_1_xlslice has unconnected port Din[14]
+WARNING: [Synth 8-3331] design xlslice_v1_0_1_xlslice has unconnected port Din[13]
+WARNING: [Synth 8-3331] design vio_v3_0_19_probe_out_one has unconnected port Bus_rst
+WARNING: [Synth 8-3331] design vio_v3_0_19_probe_out_one has unconnected port Read
+WARNING: [Synth 8-3331] design vio_v3_0_19_probe_out_one has unconnected port Bus_Data_in[15]
+WARNING: [Synth 8-3331] design vio_v3_0_19_probe_out_one has unconnected port Bus_Data_in[14]
+WARNING: [Synth 8-3331] design vio_v3_0_19_probe_out_one has unconnected port Bus_Data_in[13]
+WARNING: [Synth 8-3331] design vio_v3_0_19_probe_out_one has unconnected port Bus_Data_in[12]
+WARNING: [Synth 8-3331] design vio_v3_0_19_probe_out_one has unconnected port Bus_Data_in[11]
+WARNING: [Synth 8-3331] design vio_v3_0_19_probe_out_one has unconnected port Bus_Data_in[10]
+WARNING: [Synth 8-3331] design vio_v3_0_19_probe_out_one has unconnected port Bus_Data_in[9]
+WARNING: [Synth 8-3331] design vio_v3_0_19_probe_out_one has unconnected port Bus_Data_in[8]
+WARNING: [Synth 8-3331] design vio_v3_0_19_probe_out_one has unconnected port Bus_Data_in[7]
+WARNING: [Synth 8-3331] design vio_v3_0_19_probe_out_one has unconnected port Bus_Data_in[6]
+WARNING: [Synth 8-3331] design vio_v3_0_19_probe_out_one has unconnected port Bus_Data_in[5]
+WARNING: [Synth 8-3331] design vio_v3_0_19_probe_out_one has unconnected port Bus_Data_in[4]
+WARNING: [Synth 8-3331] design vio_v3_0_19_probe_out_one has unconnected port Bus_Data_in[3]
+WARNING: [Synth 8-3331] design vio_v3_0_19_probe_out_one has unconnected port Bus_Data_in[2]
+WARNING: [Synth 8-3331] design vio_v3_0_19_probe_out_one has unconnected port Bus_Data_in[1]
+WARNING: [Synth 8-3331] design vio_v3_0_19_probe_out_one has unconnected port Internal_cnt_rst
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in0[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in1[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in2[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in3[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in4[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in5[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in6[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in7[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in8[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in9[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in10[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in11[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in12[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in13[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in14[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in15[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in16[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in17[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in18[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in19[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in20[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in21[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in22[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in23[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in24[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in25[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in26[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in27[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in28[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in29[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in30[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in31[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in32[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in33[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in34[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in35[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in36[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in37[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in38[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in39[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in40[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in41[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in42[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in43[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in44[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in45[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in46[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in47[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in48[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in49[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in50[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in51[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in52[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in53[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in54[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in55[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in56[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in57[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in58[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in59[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in60[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in61[0]
+WARNING: [Synth 8-3331] design vio_v3_0_19_vio has unconnected port probe_in62[0]
+INFO: [Common 17-14] Message 'Synth 8-3331' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:01:36 ; elapsed = 00:01:39 . Memory (MB): peak = 995.441 ; gain = 586.938
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[31] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[30] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[29] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[28] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[27] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[26] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[25] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[24] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[23] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[22] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[21] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[20] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[19] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[18] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[17] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[16] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[15] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[14] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[13] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[12] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[11] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[10] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[9] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[8] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[7] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[6] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[5] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[4] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[3] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[2] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[1] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux1:d[0] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:22]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[31] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[30] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[29] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[28] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[27] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[26] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[25] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[24] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[23] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[22] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[21] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[20] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[19] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[18] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[17] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[16] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[15] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[14] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[13] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[12] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[11] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[10] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[9] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[8] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[7] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[6] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[5] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[4] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[3] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[2] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[1] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+WARNING: [Synth 8-3295] tying undriven pin mux2:d[0] to constant 0 [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v:27]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[36] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[35] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[34] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[33] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[32] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[31] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[30] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[29] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[28] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[27] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[26] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[25] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[24] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[23] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[22] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[21] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[20] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[19] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[18] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[17] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[16] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[15] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[14] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[13] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[12] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[11] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[10] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[9] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[8] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[7] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[6] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[5] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[4] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[3] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[2] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Synth 8-3295] tying undriven pin inst:sl_iport0[1] to constant 0 [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/synth/design_1_ila_0_0.v:3223]
+INFO: [Common 17-14] Message 'Synth 8-3295' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:36 ; elapsed = 00:01:40 . Memory (MB): peak = 995.441 ; gain = 586.938
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:01:36 ; elapsed = 00:01:40 . Memory (MB): peak = 995.441 ; gain = 586.938
+---------------------------------------------------------------------------------
+INFO: [Netlist 29-17] Analyzing 57 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/ila_v6_2/constraints/ila.xdc] for cell 'design_1_i/ila_0/inst'
+Finished Parsing XDC File [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_ila_0_0/ila_v6_2/constraints/ila.xdc] for cell 'design_1_i/ila_0/inst'
+Parsing XDC File [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_vio_0_0/design_1_vio_0_0.xdc] for cell 'design_1_i/vio_0'
+Finished Parsing XDC File [c:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.srcs/sources_1/bd/design_1/ip/design_1_vio_0_0/design_1_vio_0_0.xdc] for cell 'design_1_i/vio_0'
+Parsing XDC File [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/pin_assignment.xdc]
+Finished Parsing XDC File [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/pin_assignment.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/pin_assignment.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/design_1_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/design_1_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.runs/synth_1/dont_touch.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.runs/synth_1/dont_touch.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/design_1_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/design_1_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1034.309 ; gain = 0.000
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1034.395 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 37 instances were transformed.
+  CFGLUT5 => CFGLUT5 (SRLC32E, SRL16E): 32 instances
+  CFGLUT5 => SRLC32E: 5 instances
+
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1034.395 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.042 . Memory (MB): peak = 1034.395 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:01:43 ; elapsed = 00:01:48 . Memory (MB): peak = 1034.488 ; gain = 625.984
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z010clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:01:43 ; elapsed = 00:01:48 . Memory (MB): peak = 1034.488 ; gain = 625.984
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property DONT_TOUCH = true for design_1_i/ila_0/inst. (constraint file  {C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.runs/synth_1/dont_touch.xdc}, line 72).
+Applied set_property DONT_TOUCH = true for design_1_i. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for design_1_i/IF_Stage_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for design_1_i/IF_Stage_Reg_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for design_1_i/ID_Stage_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for design_1_i/ID_Stage_Reg_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for design_1_i/EXE_Stage_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for design_1_i/EXE_Stage_Reg_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for design_1_i/MEM_Stage_Reg_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for design_1_i/WB_Stage_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for design_1_i/HazardUnit_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for design_1_i/debouncer_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for design_1_i/xlslice_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for design_1_i/dist_mem_gen_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for design_1_i/ila_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for design_1_i/xlslice_1. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for design_1_i/StatusRegister_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for design_1_i/xlconstant_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for design_1_i/dist_mem_gen_2. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for design_1_i/ForwardingUnit_0. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for design_1_i/xlconstant_1. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for design_1_i/vio_0. (constraint file  auto generated constraint, line ).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:01:43 ; elapsed = 00:01:48 . Memory (MB): peak = 1034.488 ; gain = 625.984
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'xsdbs_v1_0_2_reg_p2s__parameterized1'
+INFO: [Synth 8-5544] ROM "data_out_sel" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "shift_en" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'xsdbs_v1_0_2_reg_p2s'
+INFO: [Synth 8-5544] ROM "data_out_sel" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "shift_en" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'xsdbs_v1_0_2_reg_p2s__parameterized0'
+INFO: [Synth 8-5544] ROM "data_out_sel" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "shift_en" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "drdy_mux_temp" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "adv_drdy" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "read_addr" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "curr_read_block" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "read_en" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "wr_probe_out" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "wr_en_int0" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "wr_en_int0" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "wr_en_int0" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "wr_en_int0" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "wr_en_int0" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rd_en_int0" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "rd_en_int0" won't be mapped to RAM because it is too sparse
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+                    IDLE |                             0001 |                             0001
+                     REG |                             0010 |                             0010
+                     P2S |                             0100 |                             0100
+                     S2P |                             1000 |                             1000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3898] No Re-encoding of one hot register 'current_state_reg' in module 'xsdbs_v1_0_2_reg_p2s__parameterized1'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+                    IDLE |                             0001 |                             0001
+                     REG |                             0010 |                             0010
+                     P2S |                             0100 |                             0100
+                     S2P |                             1000 |                             1000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3898] No Re-encoding of one hot register 'current_state_reg' in module 'xsdbs_v1_0_2_reg_p2s'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+                    IDLE |                             0001 |                             0001
+                     REG |                             0010 |                             0010
+                     P2S |                             0100 |                             0100
+                     S2P |                             1000 |                             1000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3898] No Re-encoding of one hot register 'current_state_reg' in module 'xsdbs_v1_0_2_reg_p2s__parameterized0'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:01:51 ; elapsed = 00:01:56 . Memory (MB): peak = 1034.488 ; gain = 625.984
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     33 Bit       Adders := 2     
+	   3 Input     33 Bit       Adders := 1     
+	   4 Input     33 Bit       Adders := 1     
+	   2 Input     32 Bit       Adders := 2     
+	   2 Input     10 Bit       Adders := 3     
+	   2 Input      9 Bit       Adders := 1     
+	   2 Input      7 Bit       Adders := 2     
+	   2 Input      6 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 4     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
+	   2 Input     13 Bit         XORs := 17    
+	   2 Input      1 Bit         XORs := 5     
++---Registers : 
+	             1024 Bit    Registers := 2     
+	              240 Bit    Registers := 1     
+	              224 Bit    Registers := 9     
+	              128 Bit    Registers := 2     
+	               33 Bit    Registers := 2     
+	               32 Bit    Registers := 27    
+	               24 Bit    Registers := 1     
+	               17 Bit    Registers := 2     
+	               16 Bit    Registers := 87    
+	               12 Bit    Registers := 1     
+	               10 Bit    Registers := 9     
+	                9 Bit    Registers := 1     
+	                7 Bit    Registers := 4     
+	                6 Bit    Registers := 2     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 14    
+	                3 Bit    Registers := 2     
+	                2 Bit    Registers := 5     
+	                1 Bit    Registers := 127   
++---Muxes : 
+	   2 Input    225 Bit        Muxes := 1     
+	   4 Input     32 Bit        Muxes := 3     
+	   2 Input     32 Bit        Muxes := 106   
+	   2 Input     24 Bit        Muxes := 1     
+	   2 Input     16 Bit        Muxes := 14    
+	  16 Input     16 Bit        Muxes := 1     
+	   4 Input     16 Bit        Muxes := 1     
+	   3 Input     16 Bit        Muxes := 1     
+	   8 Input     16 Bit        Muxes := 1     
+	   2 Input     15 Bit        Muxes := 3     
+	   3 Input     13 Bit        Muxes := 1     
+	   2 Input     12 Bit        Muxes := 1     
+	   8 Input     10 Bit        Muxes := 1     
+	   2 Input      9 Bit        Muxes := 1     
+	   3 Input      7 Bit        Muxes := 1     
+	   8 Input      7 Bit        Muxes := 1     
+	   2 Input      6 Bit        Muxes := 4     
+	   2 Input      5 Bit        Muxes := 2     
+	   2 Input      4 Bit        Muxes := 18    
+	   5 Input      4 Bit        Muxes := 3     
+	  16 Input      4 Bit        Muxes := 1     
+	   8 Input      4 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 3     
+	  10 Input      3 Bit        Muxes := 1     
+	   4 Input      2 Bit        Muxes := 2     
+	   2 Input      2 Bit        Muxes := 5     
+	  10 Input      1 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 99    
+	   3 Input      1 Bit        Muxes := 4     
+	   4 Input      1 Bit        Muxes := 6     
+	   9 Input      1 Bit        Muxes := 1     
+	   8 Input      1 Bit        Muxes := 5     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module Mux4to1 
+Detailed RTL Component Info : 
++---Muxes : 
+	   4 Input     32 Bit        Muxes := 1     
+Module Val2Generate 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 63    
+	   4 Input     32 Bit        Muxes := 1     
+Module ALU 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     33 Bit       Adders := 2     
+	   3 Input     33 Bit       Adders := 1     
+	   4 Input     33 Bit       Adders := 1     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
++---Muxes : 
+	  10 Input      1 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+	   3 Input      1 Bit        Muxes := 1     
+Module Adder 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+Module EXE_Stage_Reg 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 2     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 2     
+	   2 Input      4 Bit        Muxes := 1     
+Module ForwardingUnit 
+Detailed RTL Component Info : 
++---Muxes : 
+	   4 Input      2 Bit        Muxes := 2     
+Module HazardUnit 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 3     
+Module ControlUnit 
+Detailed RTL Component Info : 
++---Muxes : 
+	   4 Input      1 Bit        Muxes := 5     
+Module Mux2to1 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input      9 Bit        Muxes := 1     
+Module Mux2to1__parameterized0 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input      4 Bit        Muxes := 1     
+Module RegisterFile 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 16    
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 32    
+	   2 Input      1 Bit        Muxes := 32    
+Module ID_Stage_Reg 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 3     
+	               24 Bit    Registers := 1     
+	               12 Bit    Registers := 1     
+	                4 Bit    Registers := 5     
+	                1 Bit    Registers := 6     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 3     
+	   2 Input     24 Bit        Muxes := 1     
+	   2 Input     12 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 5     
+Module Adder__parameterized0 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+Module Mux2to1__parameterized1 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module RegisterPosEdge 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
+Module IF_Stage_Reg 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 2     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 1     
+Module MEM_Stage_Reg 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 2     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 2     
+	   2 Input      4 Bit        Muxes := 1     
+Module StatusRegister 
+Detailed RTL Component Info : 
++---Registers : 
+	                4 Bit    Registers := 1     
+Module Mux2to1__parameterized2 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module debouncer 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 1     
+Module spram 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
+Module xsdbs_v1_0_2_xsdbs 
+Detailed RTL Component Info : 
++---Registers : 
+	              128 Bit    Registers := 1     
+	               17 Bit    Registers := 1     
+	               16 Bit    Registers := 4     
+	                1 Bit    Registers := 4     
++---Muxes : 
+	   2 Input     16 Bit        Muxes := 1     
+Module xsdbs_v1_0_2_reg_stat 
+Detailed RTL Component Info : 
++---Registers : 
+	               16 Bit    Registers := 1     
+Module xsdbs_v1_0_2_reg_ctl 
+Detailed RTL Component Info : 
++---Registers : 
+	               16 Bit    Registers := 1     
+Module xsdbs_v1_0_2_reg__parameterized18 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input     13 Bit         XORs := 1     
+Module xsdbs_v1_0_2_reg_ctl__parameterized0 
+Detailed RTL Component Info : 
++---Registers : 
+	               16 Bit    Registers := 1     
+Module xsdbs_v1_0_2_reg__parameterized19 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input     13 Bit         XORs := 1     
+Module xsdbs_v1_0_2_reg__parameterized33 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input     13 Bit         XORs := 1     
+Module xsdbs_v1_0_2_reg__parameterized34 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input     13 Bit         XORs := 1     
+Module xsdbs_v1_0_2_reg__parameterized35 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input     13 Bit         XORs := 1     
+Module xsdbs_v1_0_2_reg__parameterized36 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input     13 Bit         XORs := 1     
+Module xsdbs_v1_0_2_reg__parameterized37 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input     13 Bit         XORs := 1     
+Module xsdbs_v1_0_2_reg_ctl__parameterized1 
+Detailed RTL Component Info : 
++---Registers : 
+	               16 Bit    Registers := 1     
+Module xsdbs_v1_0_2_reg__parameterized38 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input     13 Bit         XORs := 1     
+Module xsdbs_v1_0_2_reg__parameterized39 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input     13 Bit         XORs := 1     
+Module xsdbs_v1_0_2_reg__parameterized40 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input     13 Bit         XORs := 1     
+Module xsdbs_v1_0_2_reg__parameterized41 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input     13 Bit         XORs := 1     
+Module xsdbs_v1_0_2_reg__parameterized42 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input     13 Bit         XORs := 1     
+Module xsdbs_v1_0_2_reg__parameterized43 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input     13 Bit         XORs := 1     
+Module xsdbs_v1_0_2_reg__parameterized44 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input     13 Bit         XORs := 1     
+Module xsdbs_v1_0_2_reg_p2s__parameterized1 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      4 Bit       Adders := 1     
++---XORs : 
+	   2 Input     13 Bit         XORs := 1     
++---Registers : 
+	               16 Bit    Registers := 2     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   2 Input     16 Bit        Muxes := 1     
+	   2 Input     15 Bit        Muxes := 1     
+	   5 Input      4 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 3     
+	   2 Input      3 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 5     
+	   3 Input      1 Bit        Muxes := 1     
+Module xsdbs_v1_0_2_reg_stream 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 1     
+Module xsdbs_v1_0_2_reg_stream__parameterized0 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 1     
+Module xsdbs_v1_0_2_reg_p2s 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      4 Bit       Adders := 1     
++---XORs : 
+	   2 Input     13 Bit         XORs := 1     
++---Registers : 
+	               16 Bit    Registers := 2     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   2 Input     16 Bit        Muxes := 1     
+	   2 Input     15 Bit        Muxes := 1     
+	   5 Input      4 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 3     
+	   2 Input      3 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 5     
+	   3 Input      1 Bit        Muxes := 1     
+Module xsdbs_v1_0_2_reg_p2s__parameterized0 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      4 Bit       Adders := 1     
++---XORs : 
+	   2 Input     13 Bit         XORs := 1     
++---Registers : 
+	               16 Bit    Registers := 2     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   2 Input     16 Bit        Muxes := 1     
+	   2 Input     15 Bit        Muxes := 1     
+	   5 Input      4 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 3     
+	   2 Input      3 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 5     
+	   3 Input      1 Bit        Muxes := 1     
+Module ila_v6_2_8_ila_register 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      9 Bit       Adders := 1     
+	   2 Input      7 Bit       Adders := 2     
+	   2 Input      6 Bit       Adders := 1     
++---Registers : 
+	             1024 Bit    Registers := 2     
+	               17 Bit    Registers := 1     
+	               16 Bit    Registers := 12    
+	                9 Bit    Registers := 1     
+	                7 Bit    Registers := 2     
+	                6 Bit    Registers := 1     
+	                1 Bit    Registers := 31    
++---Muxes : 
+	  16 Input     16 Bit        Muxes := 1     
+	   2 Input     16 Bit        Muxes := 8     
+	   4 Input     16 Bit        Muxes := 1     
+	   3 Input     16 Bit        Muxes := 1     
+	   8 Input     16 Bit        Muxes := 1     
+	   3 Input     13 Bit        Muxes := 1     
+	   2 Input      6 Bit        Muxes := 4     
+	   2 Input      5 Bit        Muxes := 2     
+	  16 Input      4 Bit        Muxes := 1     
+	  10 Input      3 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 13    
+	   9 Input      1 Bit        Muxes := 1     
+Module ltlib_v1_0_0_all_typeA_slice 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+Module ltlib_v1_0_0_allx_typeA__parameterized0 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 2     
+Module ltlib_v1_0_0_match__parameterized0 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+Module ltlib_v1_0_0_allx_typeA 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+Module ltlib_v1_0_0_match 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+Module ila_v6_2_8_ila_trigger 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 3     
+Module ltlib_v1_0_0_async_edge_xfer 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	                1 Bit    Registers := 5     
+Module ltlib_v1_0_0_rising_edge_detection 
+Detailed RTL Component Info : 
++---Registers : 
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      2 Bit        Muxes := 2     
+Module ila_v6_2_8_ila_reset_ctrl 
+Detailed RTL Component Info : 
++---Registers : 
+	                6 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
+Module ltlib_v1_0_0_cfglut7 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 3     
+Module ltlib_v1_0_0_cfglut6 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 1     
+Module ltlib_v1_0_0_allx_typeA_nodelay 
+Detailed RTL Component Info : 
++---Registers : 
+	               10 Bit    Registers := 1     
+Module ila_v6_2_8_ila_cap_sample_counter 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     10 Bit       Adders := 1     
++---Registers : 
+	               10 Bit    Registers := 1     
+Module ila_v6_2_8_ila_cap_window_counter 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     10 Bit       Adders := 1     
++---Registers : 
+	               10 Bit    Registers := 1     
+Module ila_v6_2_8_ila_cap_addrgen 
+Detailed RTL Component Info : 
++---Registers : 
+	               33 Bit    Registers := 2     
+	               16 Bit    Registers := 1     
+	               10 Bit    Registers := 3     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 10    
+Module ltlib_v1_0_0_cfglut6__parameterized0 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 1     
+Module ila_v6_2_8_ila_cap_ctrl_legacy 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 1     
+	   4 Input      1 Bit        Muxes := 1     
+Module ltlib_v1_0_0_generic_memrd 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     10 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 1     
++---Registers : 
+	              240 Bit    Registers := 1     
+	               10 Bit    Registers := 1     
+	                7 Bit    Registers := 1     
+	                4 Bit    Registers := 3     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   8 Input     10 Bit        Muxes := 1     
+	   3 Input      7 Bit        Muxes := 1     
+	   8 Input      7 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 1     
+	   8 Input      4 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 1     
+	   8 Input      1 Bit        Muxes := 5     
+Module ila_v6_2_8_ila_core 
+Detailed RTL Component Info : 
++---Registers : 
+	              224 Bit    Registers := 9     
+	               16 Bit    Registers := 2     
+	                2 Bit    Registers := 3     
+	                1 Bit    Registers := 5     
++---Muxes : 
+	   2 Input    225 Bit        Muxes := 1     
+Module ila_v6_2_8_ila 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 6     
+Module vio_v3_0_19_probe_out_one 
+Detailed RTL Component Info : 
++---Registers : 
+	               16 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 1     
+Module vio_v3_0_19_probe_out_all 
+Detailed RTL Component Info : 
++---Registers : 
+	               16 Bit    Registers := 1     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 2     
+Module xsdbs_v1_0_2_xsdbs__parameterized0 
+Detailed RTL Component Info : 
++---Registers : 
+	              128 Bit    Registers := 1     
+	               16 Bit    Registers := 2     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     16 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+Module vio_v3_0_19_decoder 
+Detailed RTL Component Info : 
++---Registers : 
+	               16 Bit    Registers := 2     
+	                7 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                3 Bit    Registers := 2     
+	                1 Bit    Registers := 9     
++---Muxes : 
+	   2 Input     16 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 7     
+Module vio_v3_0_19_vio 
+Detailed RTL Component Info : 
++---Registers : 
+	               16 Bit    Registers := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 80 (col length:40)
+BRAMs: 120 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-5544] ROM "reg_srl_fff/" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "reg_srl_fff/" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "reg_srl_fff/data_out_sel" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "reg_srl_fff/shift_en" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "reg_srl_fff/" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "MU_SRL[7].mu_srl_reg/" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "MU_SRL[7].mu_srl_reg/" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "MU_SRL[7].mu_srl_reg/data_out_sel" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "MU_SRL[7].mu_srl_reg/shift_en" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "MU_SRL[7].mu_srl_reg/" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "TC_SRL[0].tc_srl_reg/" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "TC_SRL[0].tc_srl_reg/" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "TC_SRL[0].tc_srl_reg/data_out_sel" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "TC_SRL[0].tc_srl_reg/shift_en" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "TC_SRL[0].tc_srl_reg/" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "drdy_mux_temp" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "reg_srl_fff/" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "reg_srl_fff/" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "MU_SRL[7].mu_srl_reg/" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "MU_SRL[7].mu_srl_reg/" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "TC_SRL[0].tc_srl_reg/" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "TC_SRL[0].tc_srl_reg/" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "drdy_mux_temp" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ila_core_inst/xsdb_memory_read_inst/curr_read_block" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ila_core_inst/xsdb_memory_read_inst/read_en" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ila_core_inst/xsdb_memory_read_inst/read_addr" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "PROBE_OUT_ALL_INST/wr_probe_out" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "DECODER_INST/wr_en_int0" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "DECODER_INST/wr_en_int0" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "DECODER_INST/wr_en_int0" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "DECODER_INST/wr_en_int0" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "DECODER_INST/wr_en_int0" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg1_reg[1008] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg0_reg[1008] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg1_reg[1009] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg0_reg[1009] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg1_reg[1010] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg0_reg[1010] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg1_reg[1011] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg0_reg[1011] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg1_reg[1012] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg0_reg[1012] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg1_reg[1013] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg0_reg[1013] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg1_reg[1014] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg0_reg[1014] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg1_reg[1015] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg0_reg[1015] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg1_reg[1016] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg0_reg[1016] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg1_reg[1017] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg0_reg[1017] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg1_reg[1018] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg0_reg[1018] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg1_reg[1019] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg0_reg[1019] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg1_reg[1020] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg0_reg[1020] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg1_reg[1021] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg0_reg[1021] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg1_reg[1022] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg0_reg[1022] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg1_reg[1023] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/shift_reg0_reg[1023] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_trig/shift_cap_strg_qual_reg )
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/slaveRegDo_ff8_reg[0]' (FDRE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/slaveRegDo_ff8_reg[10]'
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_ff7_reg[0] )
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[0]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_892/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[0]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_887/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[0]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/N_DDR_MODE_MU1.MU_STATUS[7].mu_tpid_reg/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[0]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/N_DDR_MODE_MU1.MU_STATUS[7].mu_tpid_reg/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/N_DDR_MODE.PROBE_STATUS[0].probe_width_reg/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[0]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_14/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[0]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_13/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[0]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_12/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[0]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_11/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[0]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_10/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[0]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[0]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_e/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[0]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_d/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[0]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_c/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[0]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_b/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[0]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_4/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[0]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/N_DDR_MODE_MU1.MU_STATUS[7].mu_tpid_reg/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_3/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[0]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_2/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[0]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_1/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[0]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_0/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[0]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/slaveRegDo_ff8_reg[1]' (FDRE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/slaveRegDo_ff8_reg[3]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_ff7_reg[1] )
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_892/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_887/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/N_DDR_MODE_MU1.MU_STATUS[7].mu_tpid_reg/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/N_DDR_MODE_MU1.MU_STATUS[7].mu_tpid_reg/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/N_DDR_MODE.PROBE_STATUS[0].probe_width_reg/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_14/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_13/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_12/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_11/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_10/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_e/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_d/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_c/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_b/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_4/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_3/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_2/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_1/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_0/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[1]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/slaveRegDo_ff8_reg[2]' (FDRE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/slaveRegDo_ff8_reg[10]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_ff7_reg[2] )
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_892/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_887/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/N_DDR_MODE_MU1.MU_STATUS[7].mu_tpid_reg/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/N_DDR_MODE.PROBE_STATUS[0].probe_width_reg/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[5]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/N_DDR_MODE.PROBE_STATUS[0].probe_width_reg/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_14/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_13/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_12/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_11/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_10/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_e/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_d/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_c/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_b/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_4/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_3/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_2/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_1/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_0/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[2]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/slaveRegDo_ff8_reg[3]' (FDRE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/slaveRegDo_ff8_reg[9]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_ff7_reg[3] )
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_892/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/N_DDR_MODE_MU1.MU_STATUS[7].mu_tpid_reg/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/N_DDR_MODE.PROBE_STATUS[0].probe_width_reg/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_14/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_13/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_12/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_11/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_10/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_e/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_d/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_c/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_b/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_4/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_3/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/N_DDR_MODE.PROBE_STATUS[0].probe_width_reg/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[5]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_2/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_1/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_0/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[3]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/slaveRegDo_ff8_reg[4]' (FDRE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/slaveRegDo_ff8_reg[10]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_ff7_reg[4] )
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[5]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_887/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[5]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/N_DDR_MODE_MU1.MU_STATUS[7].mu_tpid_reg/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[5]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/N_DDR_MODE.PROBE_STATUS[0].probe_width_reg/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[5]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_14/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[5]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_13/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[5]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_12/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[5]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_11/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[5]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_10/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[5]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[5]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_e/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[5]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_d/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[5]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_c/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[5]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_b/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[5]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_8/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[5]'
+INFO: [Synth 8-3886] merging instance 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_4/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[4]' (FDE) to 'design_1_i/ila_0/inst/ila_core_inst/u_ila_regs/reg_88f/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[5]'
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_ff7_reg[5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_ff7_reg[6] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_ff7_reg[7] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_ff8_reg[8] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_ff7_reg[8] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_ff7_reg[9] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_ff7_reg[10] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/reg_1/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[10] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_ff7_reg[11] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_ff8_reg[12] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_ff7_reg[12] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_ff7_reg[13] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_ff7_reg[14] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_ff7_reg[15] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/reg_0/I_EN_STAT_EQ1.U_STAT/xsdb_reg_reg[15] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_6_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_6_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_6_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_6_reg[3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_6_reg[4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_6_reg[5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_6_reg[6] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_6_reg[7] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_6_reg[8] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_6_reg[9] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_6_reg[10] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_6_reg[11] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_6_reg[12] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_6_reg[13] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_6_reg[14] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_6_reg[15] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_trig/CAP_QUAL_STRG_reg )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[6] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[7] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[8] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[9] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[10] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[11] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[12] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[13] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[14] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/ila_0/inst/\ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[15] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/vio_0/inst/\PROBE_OUT_ALL_INST/G_PROBE_OUT[0].PROBE_OUT0_INST/data_int_reg[15] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (design_1_i/vio_0/inst/\PROBE_OUT_ALL_INST/Probe_out_reg_int_reg[15] )
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:02:21 ; elapsed = 00:02:28 . Memory (MB): peak = 1065.703 ; gain = 657.199
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+ROM:
++------------+------------+---------------+----------------+
+|Module Name | RTL Object | Depth x Width | Implemented As | 
++------------+------------+---------------+----------------+
+|rom         | rom[8191]  | 8192x32       | LUT            | 
+|rom         | rom[8191]  | 8192x32       | LUT            | 
++------------+------------+---------------+----------------+
+
+
+Distributed RAM: Preliminary Mapping  Report (see note below)
++-----------------------------+-----------------------------------------------------------+----------------+----------------------+--------------------+
+|Module Name                  | RTL Object                                                | Inference      | Size (Depth x Width) | Primitives         | 
++-----------------------------+-----------------------------------------------------------+----------------+----------------------+--------------------+
+|design_1_i/dist_mem_gen_2/U0 | synth_options.dist_mem_inst/gen_sp_ram.spram_inst/ram_reg | User Attribute | 8 K x 32             | RAM256X1S x 1024   | 
++-----------------------------+-----------------------------------------------------------+----------------+----------------------+--------------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:02:29 ; elapsed = 00:02:35 . Memory (MB): peak = 1065.703 ; gain = 657.199
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:02:39 ; elapsed = 00:02:45 . Memory (MB): peak = 1301.785 ; gain = 893.281
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping  Report
++-----------------------------+-----------------------------------------------------------+----------------+----------------------+--------------------+
+|Module Name                  | RTL Object                                                | Inference      | Size (Depth x Width) | Primitives         | 
++-----------------------------+-----------------------------------------------------------+----------------+----------------------+--------------------+
+|design_1_i/dist_mem_gen_2/U0 | synth_options.dist_mem_inst/gen_sp_ram.spram_inst/ram_reg | User Attribute | 8 K x 32             | RAM256X1S x 1024   | 
++-----------------------------+-----------------------------------------------------------+----------------+----------------------+--------------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:02:41 ; elapsed = 00:02:48 . Memory (MB): peak = 1301.785 ; gain = 893.281
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:42 ; elapsed = 00:02:49 . Memory (MB): peak = 1301.785 ; gain = 893.281
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:42 ; elapsed = 00:02:49 . Memory (MB): peak = 1301.785 ; gain = 893.281
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:42 ; elapsed = 00:02:49 . Memory (MB): peak = 1301.785 ; gain = 893.281
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:42 ; elapsed = 00:02:49 . Memory (MB): peak = 1301.785 ; gain = 893.281
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:43 ; elapsed = 00:02:50 . Memory (MB): peak = 1301.785 ; gain = 893.281
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:43 ; elapsed = 00:02:50 . Memory (MB): peak = 1301.785 ; gain = 893.281
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++---------------+----------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name    | RTL Name                                                                         | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++---------------+----------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|ila_v6_2_8_ila | ila_core_inst/u_ila_regs/adv_rb_drdy4_reg                                        | 5      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|ila_v6_2_8_ila | ila_core_inst/shifted_data_in_reg[8][223]                                        | 9      | 224   | NO           | NO                 | YES               | 224    | 0       | 
+|ila_v6_2_8_ila | ila_core_inst/xsdb_memory_read_inst/multiple_read_latency.read_enable_out_reg[3] | 3      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|ila_v6_2_8_ila | ila_core_inst/xsdb_memory_read_inst/multiple_enable_latency.enable_out_reg[3]    | 3      | 1     | NO           | NO                 | YES               | 1      | 0       | 
++---------------+----------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------+------+
+|      |Cell      |Count |
++------+----------+------+
+|1     |BUFG      |     1|
+|2     |CARRY4    |    77|
+|3     |CFGLUT5   |    37|
+|4     |LUT1      |    34|
+|5     |LUT2      |   470|
+|6     |LUT3      |   185|
+|7     |LUT4      |   222|
+|8     |LUT5      |   911|
+|9     |LUT6      |  2113|
+|10    |MUXF7     |   258|
+|11    |MUXF8     |    64|
+|12    |RAM256X1S |  1024|
+|13    |RAMB18E1  |     1|
+|14    |RAMB36E1  |     6|
+|15    |SRL16E    |   228|
+|16    |SRLC16E   |     2|
+|17    |SRLC32E   |    17|
+|18    |FDCE      |   399|
+|19    |FDRE      |  2299|
+|20    |FDSE      |    13|
+|21    |IBUF      |     2|
++------+----------+------+
+
+Report Instance Areas: 
++------+----------------------------------------------------------------------------+------------------------------------------------+------+
+|      |Instance                                                                    |Module                                          |Cells |
++------+----------------------------------------------------------------------------+------------------------------------------------+------+
+|1     |top                                                                         |                                                |  8363|
+|2     |  design_1_i                                                                |design_1                                        |  8360|
+|3     |    EXE_Stage_0                                                             |design_1_EXE_Stage_0_0                          |  1487|
+|4     |      inst                                                                  |EXE_Stage                                       |  1374|
+|5     |        alu                                                                 |ALU                                             |  1333|
+|6     |        branchAddressAdder                                                  |Adder                                           |    41|
+|7     |    EXE_Stage_Reg_0                                                         |design_1_EXE_Stage_Reg_0_0                      |   142|
+|8     |      inst                                                                  |EXE_Stage_Reg                                   |   142|
+|9     |    ForwardingUnit_0                                                        |design_1_ForwardingUnit_0_0                     |    10|
+|10    |    HazardUnit_0                                                            |design_1_HazardUnit_0_0                         |     7|
+|11    |    ID_Stage_0                                                              |design_1_ID_Stage_0_0                           |  1541|
+|12    |      inst                                                                  |ID_Stage                                        |  1515|
+|13    |        registerFile                                                        |RegisterFile                                    |  1515|
+|14    |    ID_Stage_Reg_0                                                          |design_1_ID_Stage_Reg_0_0                       |   316|
+|15    |      inst                                                                  |ID_Stage_Reg                                    |   316|
+|16    |    IF_Stage_0                                                              |design_1_IF_Stage_0_0                           |    83|
+|17    |      inst                                                                  |IF_Stage                                        |    83|
+|18    |        PC                                                                  |RegisterPosEdge                                 |    75|
+|19    |        adder                                                               |Adder__parameterized0                           |     8|
+|20    |    IF_Stage_Reg_0                                                          |design_1_IF_Stage_Reg_0_0                       |   129|
+|21    |      inst                                                                  |IF_Stage_Reg                                    |   129|
+|22    |    MEM_Stage_Reg_0                                                         |design_1_MEM_Stage_Reg_0_0                      |   140|
+|23    |      inst                                                                  |MEM_Stage_Reg                                   |   140|
+|24    |    StatusRegister_0                                                        |design_1_StatusRegister_0_0                     |     4|
+|25    |      inst                                                                  |StatusRegister                                  |     4|
+|26    |    WB_Stage_0                                                              |design_1_WB_Stage_0_0                           |    32|
+|27    |      inst                                                                  |WB_Stage                                        |    32|
+|28    |        mux                                                                 |Mux2to1__parameterized2                         |    32|
+|29    |    debouncer_0                                                             |design_1_debouncer_0_0                          |    28|
+|30    |      inst                                                                  |debouncer                                       |    28|
+|31    |    dist_mem_gen_0                                                          |design_1_dist_mem_gen_0_0                       |    60|
+|32    |      U0                                                                    |dist_mem_gen_v8_0_12                            |    60|
+|33    |        \synth_options.dist_mem_inst                                        |dist_mem_gen_v8_0_12_synth                      |    60|
+|34    |          \gen_rom.rom_inst                                                 |rom                                             |    60|
+|35    |    dist_mem_gen_2                                                          |design_1_dist_mem_gen_2_0                       |  1504|
+|36    |      U0                                                                    |dist_mem_gen_v8_0_12__parameterized1            |  1504|
+|37    |        \synth_options.dist_mem_inst                                        |dist_mem_gen_v8_0_12_synth__parameterized0      |  1504|
+|38    |          \gen_sp_ram.spram_inst                                            |spram                                           |  1504|
+|39    |    ila_0                                                                   |design_1_ila_0_0                                |  2525|
+|40    |      inst                                                                  |ila_v6_2_8_ila                                  |  2525|
+|41    |        ila_core_inst                                                       |ila_v6_2_8_ila_core                             |  2518|
+|42    |          ila_trace_memory_inst                                             |ila_v6_2_8_ila_trace_memory                     |     7|
+|43    |            \SUBCORE_RAM_BLK_MEM_1.trace_block_memory                       |blk_mem_gen_v8_3_6                              |     7|
+|44    |              inst_blk_mem_gen                                              |blk_mem_gen_v8_3_6_synth                        |     7|
+|45    |                \gnbram.gnativebmg.native_blk_mem_gen                       |blk_mem_gen_top                                 |     7|
+|46    |                  \valid.cstr                                               |blk_mem_gen_generic_cstr                        |     7|
+|47    |                    \ramloop[0].ram.r                                       |blk_mem_gen_prim_width                          |     1|
+|48    |                      \prim_noinit.ram                                      |blk_mem_gen_prim_wrapper                        |     1|
+|49    |                    \ramloop[1].ram.r                                       |blk_mem_gen_prim_width__parameterized0          |     1|
+|50    |                      \prim_noinit.ram                                      |blk_mem_gen_prim_wrapper__parameterized0        |     1|
+|51    |                    \ramloop[2].ram.r                                       |blk_mem_gen_prim_width__parameterized1          |     1|
+|52    |                      \prim_noinit.ram                                      |blk_mem_gen_prim_wrapper__parameterized1        |     1|
+|53    |                    \ramloop[3].ram.r                                       |blk_mem_gen_prim_width__parameterized2          |     1|
+|54    |                      \prim_noinit.ram                                      |blk_mem_gen_prim_wrapper__parameterized2        |     1|
+|55    |                    \ramloop[4].ram.r                                       |blk_mem_gen_prim_width__parameterized3          |     1|
+|56    |                      \prim_noinit.ram                                      |blk_mem_gen_prim_wrapper__parameterized3        |     1|
+|57    |                    \ramloop[5].ram.r                                       |blk_mem_gen_prim_width__parameterized4          |     1|
+|58    |                      \prim_noinit.ram                                      |blk_mem_gen_prim_wrapper__parameterized4        |     1|
+|59    |                    \ramloop[6].ram.r                                       |blk_mem_gen_prim_width__parameterized5          |     1|
+|60    |                      \prim_noinit.ram                                      |blk_mem_gen_prim_wrapper__parameterized5        |     1|
+|61    |          u_ila_cap_ctrl                                                    |ila_v6_2_8_ila_cap_ctrl_legacy                  |   277|
+|62    |            U_CDONE                                                         |ltlib_v1_0_0_cfglut6__parameterized0            |     5|
+|63    |            U_NS0                                                           |ltlib_v1_0_0_cfglut7                            |     6|
+|64    |            U_NS1                                                           |ltlib_v1_0_0_cfglut7_23                         |     6|
+|65    |            u_cap_addrgen                                                   |ila_v6_2_8_ila_cap_addrgen                      |   255|
+|66    |              U_CMPRESET                                                    |ltlib_v1_0_0_cfglut6                            |     3|
+|67    |              u_cap_sample_counter                                          |ila_v6_2_8_ila_cap_sample_counter               |    61|
+|68    |                U_SCE                                                       |ltlib_v1_0_0_cfglut4_30                         |     1|
+|69    |                U_SCMPCE                                                    |ltlib_v1_0_0_cfglut5_31                         |     1|
+|70    |                U_SCRST                                                     |ltlib_v1_0_0_cfglut6_32                         |     5|
+|71    |                u_scnt_cmp                                                  |ltlib_v1_0_0_match_nodelay_33                   |    22|
+|72    |                  \allx_typeA_match_detection.ltlib_v1_0_0_allx_typeA_inst  |ltlib_v1_0_0_allx_typeA_nodelay_34              |    22|
+|73    |                    DUT                                                     |ltlib_v1_0_0_all_typeA__parameterized0_35       |    12|
+|74    |                      \I_WHOLE_SLICE.G_SLICE_IDX[0].U_ALL_SRL_SLICE         |ltlib_v1_0_0_all_typeA_slice__parameterized0_36 |     5|
+|75    |                      \I_WHOLE_SLICE.G_SLICE_IDX[1].U_ALL_SRL_SLICE         |ltlib_v1_0_0_all_typeA_slice__parameterized1_37 |     5|
+|76    |              u_cap_window_counter                                          |ila_v6_2_8_ila_cap_window_counter               |    60|
+|77    |                U_WCE                                                       |ltlib_v1_0_0_cfglut4                            |     1|
+|78    |                U_WHCMPCE                                                   |ltlib_v1_0_0_cfglut5                            |     1|
+|79    |                U_WLCMPCE                                                   |ltlib_v1_0_0_cfglut5_24                         |     1|
+|80    |                u_wcnt_hcmp                                                 |ltlib_v1_0_0_match_nodelay                      |    12|
+|81    |                  \allx_typeA_match_detection.ltlib_v1_0_0_allx_typeA_inst  |ltlib_v1_0_0_allx_typeA_nodelay_26              |    12|
+|82    |                    DUT                                                     |ltlib_v1_0_0_all_typeA__parameterized0_27       |    12|
+|83    |                      \I_WHOLE_SLICE.G_SLICE_IDX[0].U_ALL_SRL_SLICE         |ltlib_v1_0_0_all_typeA_slice__parameterized0_28 |     5|
+|84    |                      \I_WHOLE_SLICE.G_SLICE_IDX[1].U_ALL_SRL_SLICE         |ltlib_v1_0_0_all_typeA_slice__parameterized1_29 |     5|
+|85    |                u_wcnt_lcmp                                                 |ltlib_v1_0_0_match_nodelay_25                   |    22|
+|86    |                  \allx_typeA_match_detection.ltlib_v1_0_0_allx_typeA_inst  |ltlib_v1_0_0_allx_typeA_nodelay                 |    22|
+|87    |                    DUT                                                     |ltlib_v1_0_0_all_typeA__parameterized0          |    12|
+|88    |                      \I_WHOLE_SLICE.G_SLICE_IDX[0].U_ALL_SRL_SLICE         |ltlib_v1_0_0_all_typeA_slice__parameterized0    |     5|
+|89    |                      \I_WHOLE_SLICE.G_SLICE_IDX[1].U_ALL_SRL_SLICE         |ltlib_v1_0_0_all_typeA_slice__parameterized1    |     5|
+|90    |          u_ila_regs                                                        |ila_v6_2_8_ila_register                         |  1298|
+|91    |            U_XSDB_SLAVE                                                    |xsdbs_v1_0_2_xsdbs                              |   302|
+|92    |            reg_890                                                         |xsdbs_v1_0_2_reg__parameterized51               |    16|
+|93    |              \I_EN_STAT_EQ1.U_STAT                                         |xsdbs_v1_0_2_reg_stat_22                        |    16|
+|94    |            \MU_SRL[7].mu_srl_reg                                           |xsdbs_v1_0_2_reg_p2s                            |    77|
+|95    |            \TC_SRL[0].tc_srl_reg                                           |xsdbs_v1_0_2_reg_p2s__parameterized0            |    76|
+|96    |            reg_15                                                          |xsdbs_v1_0_2_reg__parameterized33               |    17|
+|97    |              \I_EN_CTL_EQ1.U_CTL                                           |xsdbs_v1_0_2_reg_ctl_21                         |    17|
+|98    |            reg_16                                                          |xsdbs_v1_0_2_reg__parameterized34               |    21|
+|99    |              \I_EN_CTL_EQ1.U_CTL                                           |xsdbs_v1_0_2_reg_ctl_20                         |    21|
+|100   |            reg_17                                                          |xsdbs_v1_0_2_reg__parameterized35               |    29|
+|101   |              \I_EN_CTL_EQ1.U_CTL                                           |xsdbs_v1_0_2_reg_ctl_19                         |    29|
+|102   |            reg_18                                                          |xsdbs_v1_0_2_reg__parameterized36               |    20|
+|103   |              \I_EN_CTL_EQ1.U_CTL                                           |xsdbs_v1_0_2_reg_ctl_18                         |    20|
+|104   |            reg_19                                                          |xsdbs_v1_0_2_reg__parameterized37               |    32|
+|105   |              \I_EN_CTL_EQ1.U_CTL                                           |xsdbs_v1_0_2_reg_ctl_17                         |    32|
+|106   |            reg_1a                                                          |xsdbs_v1_0_2_reg__parameterized38               |    17|
+|107   |              \I_EN_CTL_EQ1.U_CTL                                           |xsdbs_v1_0_2_reg_ctl__parameterized1_16         |    17|
+|108   |            reg_6                                                           |xsdbs_v1_0_2_reg__parameterized18               |    30|
+|109   |              \I_EN_CTL_EQ1.U_CTL                                           |xsdbs_v1_0_2_reg_ctl_15                         |    30|
+|110   |            reg_7                                                           |xsdbs_v1_0_2_reg__parameterized19               |    29|
+|111   |              \I_EN_CTL_EQ1.U_CTL                                           |xsdbs_v1_0_2_reg_ctl__parameterized0            |    29|
+|112   |            reg_8                                                           |xsdbs_v1_0_2_reg__parameterized20               |     5|
+|113   |              \I_EN_STAT_EQ1.U_STAT                                         |xsdbs_v1_0_2_reg_stat_14                        |     5|
+|114   |            reg_80                                                          |xsdbs_v1_0_2_reg__parameterized39               |    20|
+|115   |              \I_EN_CTL_EQ1.U_CTL                                           |xsdbs_v1_0_2_reg_ctl__parameterized1_13         |    20|
+|116   |            reg_81                                                          |xsdbs_v1_0_2_reg__parameterized40               |    61|
+|117   |              \I_EN_CTL_EQ1.U_CTL                                           |xsdbs_v1_0_2_reg_ctl_12                         |    61|
+|118   |            reg_82                                                          |xsdbs_v1_0_2_reg__parameterized41               |    17|
+|119   |              \I_EN_CTL_EQ1.U_CTL                                           |xsdbs_v1_0_2_reg_ctl__parameterized1            |    17|
+|120   |            reg_83                                                          |xsdbs_v1_0_2_reg__parameterized42               |    17|
+|121   |              \I_EN_CTL_EQ1.U_CTL                                           |xsdbs_v1_0_2_reg_ctl_11                         |    17|
+|122   |            reg_84                                                          |xsdbs_v1_0_2_reg__parameterized43               |    17|
+|123   |              \I_EN_CTL_EQ1.U_CTL                                           |xsdbs_v1_0_2_reg_ctl_10                         |    17|
+|124   |            reg_85                                                          |xsdbs_v1_0_2_reg__parameterized44               |    17|
+|125   |              \I_EN_CTL_EQ1.U_CTL                                           |xsdbs_v1_0_2_reg_ctl_9                          |    17|
+|126   |            reg_887                                                         |xsdbs_v1_0_2_reg__parameterized46               |     3|
+|127   |              \I_EN_STAT_EQ1.U_STAT                                         |xsdbs_v1_0_2_reg_stat_8                         |     3|
+|128   |            reg_88d                                                         |xsdbs_v1_0_2_reg__parameterized48               |     6|
+|129   |              \I_EN_STAT_EQ1.U_STAT                                         |xsdbs_v1_0_2_reg_stat_7                         |     6|
+|130   |            reg_9                                                           |xsdbs_v1_0_2_reg__parameterized21               |    22|
+|131   |              \I_EN_STAT_EQ1.U_STAT                                         |xsdbs_v1_0_2_reg_stat_6                         |    22|
+|132   |            reg_srl_fff                                                     |xsdbs_v1_0_2_reg_p2s__parameterized1            |    87|
+|133   |            reg_stream_ffd                                                  |xsdbs_v1_0_2_reg_stream                         |    26|
+|134   |              \I_EN_CTL_EQ1.U_CTL                                           |xsdbs_v1_0_2_reg_ctl                            |    26|
+|135   |            reg_stream_ffe                                                  |xsdbs_v1_0_2_reg_stream__parameterized0         |    28|
+|136   |              \I_EN_STAT_EQ1.U_STAT                                         |xsdbs_v1_0_2_reg_stat                           |    28|
+|137   |          u_ila_reset_ctrl                                                  |ila_v6_2_8_ila_reset_ctrl                       |    46|
+|138   |            arm_detection_inst                                              |ltlib_v1_0_0_rising_edge_detection              |     5|
+|139   |            \asyncrounous_transfer.arm_in_transfer_inst                     |ltlib_v1_0_0_async_edge_xfer                    |     7|
+|140   |            \asyncrounous_transfer.arm_out_transfer_inst                    |ltlib_v1_0_0_async_edge_xfer_2                  |     6|
+|141   |            \asyncrounous_transfer.halt_in_transfer_inst                    |ltlib_v1_0_0_async_edge_xfer_3                  |     7|
+|142   |            \asyncrounous_transfer.halt_out_transfer_inst                   |ltlib_v1_0_0_async_edge_xfer_4                  |     6|
+|143   |            halt_detection_inst                                             |ltlib_v1_0_0_rising_edge_detection_5            |     6|
+|144   |          u_trig                                                            |ila_v6_2_8_ila_trigger                          |    24|
+|145   |            \N_DDR_TC.N_DDR_TC_INST[0].U_TC                                 |ltlib_v1_0_0_match                              |    11|
+|146   |              \allx_typeA_match_detection.ltlib_v1_0_0_allx_typeA_inst      |ltlib_v1_0_0_allx_typeA                         |     9|
+|147   |                DUT                                                         |ltlib_v1_0_0_all_typeA_0                        |     8|
+|148   |                  \I_WHOLE_SLICE.G_SLICE_IDX[0].U_ALL_SRL_SLICE             |ltlib_v1_0_0_all_typeA_slice_1                  |     6|
+|149   |            U_TM                                                            |ila_v6_2_8_ila_trig_match                       |    12|
+|150   |              \N_DDR_MODE.G_NMU[7].U_M                                      |ltlib_v1_0_0_match__parameterized0              |    12|
+|151   |                \allx_typeA_match_detection.ltlib_v1_0_0_allx_typeA_inst    |ltlib_v1_0_0_allx_typeA__parameterized0         |    11|
+|152   |                  DUT                                                       |ltlib_v1_0_0_all_typeA                          |     8|
+|153   |                    \I_WHOLE_SLICE.G_SLICE_IDX[0].U_ALL_SRL_SLICE           |ltlib_v1_0_0_all_typeA_slice                    |     6|
+|154   |          xsdb_memory_read_inst                                             |ltlib_v1_0_0_generic_memrd                      |   375|
+|155   |    vio_0                                                                   |design_1_vio_0_0                                |   352|
+|156   |      inst                                                                  |vio_v3_0_19_vio                                 |   352|
+|157   |        U_XSDB_SLAVE                                                        |xsdbs_v1_0_2_xsdbs__parameterized0              |   248|
+|158   |        DECODER_INST                                                        |vio_v3_0_19_decoder                             |    78|
+|159   |        PROBE_OUT_ALL_INST                                                  |vio_v3_0_19_probe_out_all                       |    10|
+|160   |          \G_PROBE_OUT[0].PROBE_OUT0_INST                                   |vio_v3_0_19_probe_out_one                       |     3|
+|161   |    xlconstant_0                                                            |design_1_xlconstant_0_0                         |     0|
+|162   |    xlconstant_1                                                            |design_1_xlconstant_1_0                         |     0|
+|163   |    xlslice_0                                                               |design_1_xlslice_0_0                            |     0|
+|164   |    xlslice_1                                                               |design_1_xlslice_1_0                            |     0|
++------+----------------------------------------------------------------------------+------------------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:43 ; elapsed = 00:02:50 . Memory (MB): peak = 1301.785 ; gain = 893.281
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1836 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:01 ; elapsed = 00:02:43 . Memory (MB): peak = 1301.785 ; gain = 854.234
+Synthesis Optimization Complete : Time (s): cpu = 00:02:43 ; elapsed = 00:02:50 . Memory (MB): peak = 1301.785 ; gain = 893.281
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 1467 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Chipscope 16-324] Core: design_1_i/ila_0 UUID: be177176-557e-59fe-ace2-fe04795a2b22 
+INFO: [Chipscope 16-324] Core: design_1_i/vio_0 UUID: 01a4b594-7c44-5fa6-bd66-f70f5f031273 
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1301.785 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1061 instances were transformed.
+  CFGLUT5 => CFGLUT5 (SRLC32E, SRL16E): 32 instances
+  CFGLUT5 => SRLC32E: 5 instances
+  RAM256X1S => RAM256X1S (MUXF7, MUXF7, MUXF8, RAMS64E, RAMS64E, RAMS64E, RAMS64E): 1024 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+438 Infos, 176 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:46 ; elapsed = 00:02:54 . Memory (MB): peak = 1301.785 ; gain = 898.016
+INFO: [Common 17-600] The following parameters have non-default value.
+tcl.collectionResultDisplayLimit
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1301.785 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/arm_final_final.runs/synth_1/design_1_wrapper.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file design_1_wrapper_utilization_synth.rpt -pb design_1_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon May 26 14:30:45 2025...

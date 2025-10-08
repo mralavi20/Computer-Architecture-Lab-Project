@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="design_1_IF_Stage_0_0_synth_1" LaunchDir="D:/SHAHZAD/00UT/sems/sem8/CA_LAB/ArmProcessor/arm_final_final/arm_final_final.runs/design_1_IF_Stage_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_IF_Stage_Reg_0_0_synth_1" LaunchDir="D:/SHAHZAD/00UT/sems/sem8/CA_LAB/ArmProcessor/arm_final_final/arm_final_final.runs/design_1_IF_Stage_Reg_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_ID_Stage_0_0_synth_1" LaunchDir="D:/SHAHZAD/00UT/sems/sem8/CA_LAB/ArmProcessor/arm_final_final/arm_final_final.runs/design_1_ID_Stage_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_ID_Stage_Reg_0_0_synth_1" LaunchDir="D:/SHAHZAD/00UT/sems/sem8/CA_LAB/ArmProcessor/arm_final_final/arm_final_final.runs/design_1_ID_Stage_Reg_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_EXE_Stage_0_0_synth_1" LaunchDir="D:/SHAHZAD/00UT/sems/sem8/CA_LAB/ArmProcessor/arm_final_final/arm_final_final.runs/design_1_EXE_Stage_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_EXE_Stage_Reg_0_0_synth_1" LaunchDir="D:/SHAHZAD/00UT/sems/sem8/CA_LAB/ArmProcessor/arm_final_final/arm_final_final.runs/design_1_EXE_Stage_Reg_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_MEM_Stage_Reg_0_0_synth_1" LaunchDir="D:/SHAHZAD/00UT/sems/sem8/CA_LAB/ArmProcessor/arm_final_final/arm_final_final.runs/design_1_MEM_Stage_Reg_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_WB_Stage_0_0_synth_1" LaunchDir="D:/SHAHZAD/00UT/sems/sem8/CA_LAB/ArmProcessor/arm_final_final/arm_final_final.runs/design_1_WB_Stage_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_HazardUnit_0_0_synth_1" LaunchDir="D:/SHAHZAD/00UT/sems/sem8/CA_LAB/ArmProcessor/arm_final_final/arm_final_final.runs/design_1_HazardUnit_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_debouncer_0_0_synth_1" LaunchDir="D:/SHAHZAD/00UT/sems/sem8/CA_LAB/ArmProcessor/arm_final_final/arm_final_final.runs/design_1_debouncer_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_dist_mem_gen_0_0_synth_1" LaunchDir="D:/SHAHZAD/00UT/sems/sem8/CA_LAB/ArmProcessor/arm_final_final/arm_final_final.runs/design_1_dist_mem_gen_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_ila_0_0_synth_1" LaunchDir="D:/SHAHZAD/00UT/sems/sem8/CA_LAB/ArmProcessor/arm_final_final/arm_final_final.runs/design_1_ila_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_dist_mem_gen_1_0_synth_1" LaunchDir="D:/SHAHZAD/00UT/sems/sem8/CA_LAB/ArmProcessor/arm_final_final/arm_final_final.runs/design_1_dist_mem_gen_1_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_StatusRegister_0_0_synth_1" LaunchDir="D:/SHAHZAD/00UT/sems/sem8/CA_LAB/ArmProcessor/arm_final_final/arm_final_final.runs/design_1_StatusRegister_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Parameters>
+		<Parameter Name="runs.monitorLSFJobs" Val="true" Type="bool"/>
+	</Parameters>
+</Runs>
+

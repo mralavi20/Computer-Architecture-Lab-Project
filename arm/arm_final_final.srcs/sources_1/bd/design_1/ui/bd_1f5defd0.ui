@@ -1,0 +1,103 @@
+{
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 6.8.11  2018-08-07 bk=1.4403 VDI=40 GEI=35 GUI=JA:9.0 non-TLS
+#  -string -flagsOSRD
+preplace portBus rst_0 -pg 1 -y 1010 -defaultsOSRD
+preplace portBus clk_0 -pg 1 -y 1040 -defaultsOSRD
+preplace inst vio_0 -pg 1 -lvl 3 -y 1460 -defaultsOSRD
+preplace inst IF_Stage_Reg_0 -pg 1 -lvl 12 -y 1160 -defaultsOSRD
+preplace inst StatusRegister_0 -pg 1 -lvl 6 -y 1120 -defaultsOSRD
+preplace inst xlslice_0 -pg 1 -lvl 10 -y 1220 -defaultsOSRD
+preplace inst ID_Stage_0 -pg 1 -lvl 7 -y 430 -defaultsOSRD
+preplace inst ID_Stage_Reg_0 -pg 1 -lvl 13 -y 260 -defaultsOSRD
+preplace inst xlconstant_0 -pg 1 -lvl 2 -y 1320 -defaultsOSRD
+preplace inst xlslice_1 -pg 1 -lvl 1 -y 1160 -defaultsOSRD
+preplace inst EXE_Stage_0 -pg 1 -lvl 5 -y 1030 -defaultsOSRD
+preplace inst WB_Stage_0 -pg 1 -lvl 4 -y 1100 -defaultsOSRD
+preplace inst xlconstant_1 -pg 1 -lvl 3 -y 1350 -defaultsOSRD
+preplace inst dist_mem_gen_0 -pg 1 -lvl 11 -y 1220 -defaultsOSRD
+preplace inst debouncer_0 -pg 1 -lvl 2 -y 1020 -defaultsOSRD
+preplace inst EXE_Stage_Reg_0 -pg 1 -lvl 14 -y 820 -defaultsOSRD
+preplace inst IF_Stage_0 -pg 1 -lvl 9 -y 1140 -defaultsOSRD
+preplace inst dist_mem_gen_2 -pg 1 -lvl 2 -y 1190 -defaultsOSRD
+preplace inst ila_0 -pg 1 -lvl 14 -y 540 -defaultsOSRD
+preplace inst MEM_Stage_Reg_0 -pg 1 -lvl 3 -y 1140 -defaultsOSRD
+preplace inst HazardUnit_0 -pg 1 -lvl 8 -y 730 -defaultsOSRD
+preplace inst ForwardingUnit_0 -pg 1 -lvl 4 -y 1460 -defaultsOSRD
+preplace netloc ID_Stage_0_r3 1 7 7 N 540 3190J 630 NJ 630 NJ 630 NJ 630 NJ 630 5230J
+preplace netloc ID_Stage_Reg_0_Val_RnOut 1 4 10 1490 100 NJ 100 NJ 100 NJ 100 NJ 100 NJ 100 NJ 100 NJ 100 4440J 540 5110
+preplace netloc MEM_Stage_Reg_0_DestOut 1 3 1 990
+preplace netloc ID_Stage_0_r4 1 7 7 2710 550 3180J 640 NJ 640 NJ 640 NJ 640 NJ 640 5240J
+preplace netloc ID_Stage_0_regfileInp1Out 1 7 6 2770 460 NJ 460 NJ 460 NJ 460 NJ 460 4630J
+preplace netloc EXE_Stage_Reg_0_ALU_ResOut 1 0 15 10 950 NJ 950 540 980 NJ 980 1380 1280 NJ 1280 NJ 1280 NJ 1280 NJ 1280 NJ 1280 NJ 1280 NJ 1280 NJ 1280 NJ 1280 5640
+preplace netloc ID_Stage_0_regfileInp2Out 1 7 6 2680 470 NJ 470 NJ 470 NJ 470 NJ 470 4650J
+preplace netloc ID_Stage_0_r5 1 7 7 2690 590 NJ 590 NJ 590 NJ 590 NJ 590 NJ 590 5220J
+preplace netloc MEM_Stage_Reg_0_WB_ENOut 1 3 1 950
+preplace netloc ID_Stage_0_Val_RmOut 1 7 6 2780 280 NJ 280 NJ 280 NJ 280 NJ 280 NJ
+preplace netloc IF_Stage_Reg_0_PCOut 1 12 1 4570
+preplace netloc ID_Stage_0_r6 1 7 7 2700 510 3200J 660 NJ 660 NJ 660 NJ 660 NJ 660 5260J
+preplace netloc ID_Stage_Reg_0_BOut 1 8 6 3190 1030 NJ 1030 NJ 1030 4120 650 4560 650 5140
+preplace netloc EXE_Stage_0_ALU_ResOut 1 5 9 1880J 990 NJ 990 2690J 960 NJ 960 NJ 960 NJ 960 NJ 960 NJ 960 5280
+preplace netloc EXE_Stage_Reg_0_DestOut 1 2 13 580 1290 960 1290 NJ 1290 1960J 1020 NJ 1020 2800 1020 NJ 1020 NJ 1020 NJ 1020 NJ 1020 NJ 1020 NJ 1020 5620
+preplace netloc MEM_Stage_Reg_0_MEM_R_ENOut 1 3 1 N
+preplace netloc ID_Stage_0_WB_ENOut 1 7 6 2780 450 NJ 450 NJ 450 NJ 450 NJ 450 4510J
+preplace netloc ID_Stage_Reg_0_SOut 1 5 9 1970 90 NJ 90 NJ 90 NJ 90 NJ 90 NJ 90 NJ 90 4620J 530 5120
+preplace netloc ID_Stage_Reg_0_Imm24Out 1 4 10 1430 70 NJ 70 NJ 70 NJ 70 NJ 70 NJ 70 NJ 70 NJ 70 4660J 510 5050
+preplace netloc IF_Stage_0_PCOut 1 9 1 3560
+preplace netloc ID_Stage_0_TwoSrcOut 1 7 1 2720
+preplace netloc ID_Stage_0_DestOut 1 7 6 N 340 NJ 340 NJ 340 NJ 340 NJ 340 4460J
+preplace netloc ID_Stage_Reg_0_Val_RmOut 1 4 10 1490 1260 1950J 1010 NJ 1010 2750J 1000 NJ 1000 NJ 1000 NJ 1000 NJ 1000 NJ 1000 5190
+preplace netloc xlconstant_1_dout 1 3 5 1000 1300 NJ 1300 NJ 1300 NJ 1300 2810
+preplace netloc IF_Stage_Reg_0_instrOut 1 6 7 2250 120 NJ 120 NJ 120 NJ 120 NJ 120 NJ 120 4430
+preplace netloc ID_Stage_Reg_0_statusOut 1 4 10 1450 790 NJ 790 NJ 790 2780J 560 NJ 560 NJ 560 NJ 560 NJ 560 NJ 560 5090
+preplace netloc ForwardingUnit_0_selSrc2Out 1 4 1 1440
+preplace netloc EXE_Stage_0_branchAddressOut 1 5 4 1920 1030 NJ 1030 NJ 1030 3140J
+preplace netloc ID_Stage_Reg_0_src2Out 1 3 11 1020 780 NJ 780 NJ 780 NJ 780 2730J 430 NJ 430 NJ 430 NJ 430 NJ 430 4480J 600 5070
+preplace netloc ID_Stage_Reg_0_WB_ENOut 1 7 7 2810 420 NJ 420 NJ 420 NJ 420 NJ 420 4460J 690 5250
+preplace netloc MEM_Stage_Reg_0_ALU_ResOut 1 3 1 960
+preplace netloc xlslice_1_Dout 1 1 1 NJ
+preplace netloc dist_mem_gen_0_spo 1 11 1 4130J
+preplace netloc xlslice_0_Dout 1 10 1 NJ
+preplace netloc rst_0_2 1 0 14 NJ 1010 220 1090 560 1010 990 900 1400 810 1940 810 2240 870 2700 890 3150 980 N 980 N 980 4140 710 4600 710 5280
+preplace netloc ID_Stage_0_EXE_CMDOut 1 7 6 2770 250 NJ 250 NJ 250 NJ 250 NJ 250 4500J
+preplace netloc ID_Stage_0_shiftOperandOut 1 7 6 2700 360 NJ 360 NJ 360 NJ 360 NJ 360 4520J
+preplace netloc clk_0_2 1 0 14 NJ 1040 230 1100 550 1000 980 880 1410 820 1930 820 2220 880 NJ 880 3160 970 NJ 970 NJ 970 4130 700 4540 700 5270
+preplace netloc WB_Stage_0_WB_ENOut 1 4 3 1360 420 NJ 420 NJ
+preplace netloc Net 1 2 12 530 50 NJ 50 NJ 50 NJ 50 NJ 50 NJ 50 NJ 50 NJ 50 NJ 50 NJ 50 4550J 720 5240
+preplace netloc Net1 1 6 6 2250 740 2750J 530 3170 1040 NJ 1040 NJ 1040 4110J
+preplace netloc ID_Stage_0_BOut 1 7 6 2730 230 NJ 230 NJ 230 NJ 230 NJ 230 4650J
+preplace netloc IF_Stage_0_AdderOut 1 9 3 3550 1160 NJ 1160 4110J
+preplace netloc ID_Stage_Reg_0_MEM_R_ENOut 1 4 10 1460 1240 1890J 980 NJ 980 2790 870 NJ 870 NJ 870 NJ 870 NJ 870 NJ 870 5170
+preplace netloc ID_Stage_0_Imm24Out 1 7 6 2760 440 NJ 440 NJ 440 NJ 440 NJ 440 4610J
+preplace netloc ID_Stage_Reg_0_EXE_CMDOut 1 4 10 1440 20 NJ 20 NJ 20 NJ 20 NJ 20 NJ 20 NJ 20 NJ 20 NJ 20 5050
+preplace netloc Net2 1 6 7 2230 760 2740J 490 NJ 490 NJ 490 NJ 490 NJ 490 4640
+preplace netloc ID_Stage_Reg_0_DestOut 1 7 7 2800 400 NJ 400 NJ 400 NJ 400 NJ 400 4500J 670 5180
+preplace netloc ID_Stage_0_MEM_W_ENOut 1 7 6 2760 240 NJ 240 NJ 240 NJ 240 NJ 240 4460J
+preplace netloc EXE_Stage_Reg_0_WB_ENOut 1 2 13 580 990 970 770 NJ 770 NJ 770 NJ 770 2790 570 3150J 680 NJ 680 NJ 680 NJ 680 NJ 680 NJ 680 5620
+preplace netloc WB_Stage_0_WB_DestOut 1 4 3 1370 440 NJ 440 NJ
+preplace netloc EXE_Stage_0_statusOut 1 5 1 1900
+preplace netloc MEM_Stage_Reg_0_DataMemoryOut 1 3 1 980
+preplace netloc ID_Stage_0_IOut 1 7 6 2680 350 NJ 350 NJ 350 NJ 350 NJ 350 4530J
+preplace netloc EXE_Stage_Reg_0_MEM_W_ENOut 1 1 14 240 1380 570J 1270 NJ 1270 NJ 1270 1970J 1290 NJ 1290 NJ 1290 NJ 1290 NJ 1290 NJ 1290 NJ 1290 NJ 1290 NJ 1290 5650
+preplace netloc dist_mem_gen_2_spo 1 2 1 N
+preplace netloc ID_Stage_0_SOut 1 7 6 2750 260 NJ 260 NJ 260 NJ 260 NJ 260 NJ
+preplace netloc WB_Stage_0_WB_ValueOut 1 4 3 1390 460 NJ 460 NJ
+preplace netloc EXE_Stage_Reg_0_MEM_R_ENOut 1 2 13 570 10 NJ 10 NJ 10 NJ 10 NJ 10 NJ 10 NJ 10 NJ 10 NJ 10 NJ 10 NJ 10 NJ 10 5650
+preplace netloc ID_Stage_Reg_0_shiftOperandOut 1 4 10 1500 110 NJ 110 NJ 110 NJ 110 NJ 110 NJ 110 NJ 110 NJ 110 4590J 550 5100
+preplace netloc ID_Stage_Reg_0_MEM_W_ENOut 1 4 10 1470 1250 1910J 1000 NJ 1000 2720J 990 NJ 990 NJ 990 NJ 990 NJ 990 NJ 990 5200
+preplace netloc ForwardingUnit_0_selSrc1Out 1 4 1 1410
+preplace netloc ID_Stage_Reg_0_PCOut 1 4 10 1480 80 NJ 80 NJ 80 NJ 80 NJ 80 NJ 80 NJ 80 NJ 80 4490J 520 5130
+preplace netloc EXE_Stage_Reg_0_Val_RmOut 1 1 14 240 800 NJ 800 NJ 800 NJ 800 NJ 800 NJ 800 2770J 1010 NJ 1010 NJ 1010 NJ 1010 NJ 1010 NJ 1010 NJ 1010 5630
+preplace netloc ID_Stage_0_r0 1 7 7 N 480 NJ 480 NJ 480 NJ 480 NJ 480 4450J 610 5160J
+preplace netloc ID_Stage_Reg_0_IOut 1 4 10 1420 60 NJ 60 NJ 60 2790J 410 NJ 410 NJ 410 NJ 410 NJ 410 4580J 500 5060
+preplace netloc ID_Stage_Reg_0_src1Out 1 3 11 1010 750 NJ 750 NJ 750 NJ 750 2760J 580 NJ 580 NJ 580 NJ 580 NJ 580 NJ 580 5080
+preplace netloc ID_Stage_0_Val_RnOut 1 7 6 2730 220 NJ 220 NJ 220 NJ 220 NJ 220 4480J
+preplace netloc ID_Stage_0_r1 1 7 7 N 500 NJ 500 NJ 500 NJ 500 NJ 500 4470J 570 5150J
+preplace netloc ID_Stage_0_r2 1 7 7 N 520 3210J 620 NJ 620 NJ 620 NJ 620 NJ 620 5210J
+preplace netloc ID_Stage_0_MEM_R_ENOut 1 7 6 2740 180 NJ 180 NJ 180 NJ 180 NJ 180 NJ
+levelinfo -pg 1 -10 120 390 770 1190 1690 2100 2510 3000 3380 3670 4010 4300 4870 5450 5670 -top 0 -bot 1600
+"
+}
+{
+   "da_clkrst_cnt":"1"
+}

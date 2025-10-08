@@ -1,0 +1,51 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../codes/Adder.v" \
+"../../../../codes/Mux2to1.v" \
+"../../../../codes/RegisterPosEdge.v" \
+"../../../../codes/IF_Stage.v" \
+"../../../../codes/IF_Stage_Reg.v" \
+"../../../../codes/ConditionCheck.v" \
+"../../../../codes/ControlUnit.v" \
+"../../../../codes/RegFile.v" \
+"../../../../codes/ID_Stage.v" \
+"../../../../codes/ID_Stage_Reg.v" \
+"../../../../codes/ALU.v" \
+"../../../../codes/Mux4to1.v" \
+"../../../../codes/Val2Generate.v" \
+"../../../../codes/EX_Stage.v" \
+"../../../../codes/EX_Stage_Reg.v" \
+"../../../../codes/MEM_Stage_Reg.v" \
+"../../../../codes/WB_Stage.v" \
+"../../../../codes/HazardUnit.v" \
+"../../../../codes/StatusRegister.v" \
+"../../../../arm_final_final.srcs/sources_1/new/ForwardingUnit.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/ip/design_1_IF_Stage_0_0/sim/design_1_IF_Stage_0_0.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/ip/design_1_IF_Stage_Reg_0_0/sim/design_1_IF_Stage_Reg_0_0.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/ip/design_1_ID_Stage_0_0/sim/design_1_ID_Stage_0_0.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/ip/design_1_ID_Stage_Reg_0_0/sim/design_1_ID_Stage_Reg_0_0.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/ip/design_1_EXE_Stage_0_0/sim/design_1_EXE_Stage_0_0.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/ip/design_1_EXE_Stage_Reg_0_0/sim/design_1_EXE_Stage_Reg_0_0.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/ip/design_1_MEM_Stage_Reg_0_0/sim/design_1_MEM_Stage_Reg_0_0.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/ip/design_1_WB_Stage_0_0/sim/design_1_WB_Stage_0_0.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/ip/design_1_HazardUnit_0_0/sim/design_1_HazardUnit_0_0.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/ip/design_1_debouncer_0_0/sim/design_1_debouncer_0_0.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/ip/design_1_xlslice_0_0/sim/design_1_xlslice_0_0.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/ip/design_1_dist_mem_gen_0_0/sim/design_1_dist_mem_gen_0_0.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/ip/design_1_ila_0_0/sim/design_1_ila_0_0.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/ip/design_1_xlslice_1_0/sim/design_1_xlslice_1_0.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/ip/design_1_StatusRegister_0_0/sim/design_1_StatusRegister_0_0.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/ip/design_1_xlconstant_0_0/sim/design_1_xlconstant_0_0.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/sim/design_1.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/ip/design_1_dist_mem_gen_2_0/sim/design_1_dist_mem_gen_2_0.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/ip/design_1_ForwardingUnit_0_0/sim/design_1_ForwardingUnit_0_0.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/ip/design_1_xlconstant_1_0/sim/design_1_xlconstant_1_0.v" \
+"../../../../arm_final_final.ip_user_files/bd/design_1/ip/design_1_vio_0_0/sim/design_1_vio_0_0.v" \
+"../../../../arm_final_final.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.v" \
+"../../../../arm_final_final.srcs/sim_1/new/TB.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

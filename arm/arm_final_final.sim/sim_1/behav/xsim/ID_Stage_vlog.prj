@@ -1,0 +1,13 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../arm_project_TBOk_synthesisProblem/arm_project/arm_project/ARMProject/codes/ConditionCheck.v" \
+"../../../../../arm_project_TBOk_synthesisProblem/arm_project/arm_project/ARMProject/codes/ControlUnit.v" \
+"../../../../../arm_project_TBOk_synthesisProblem/arm_project/arm_project/ARMProject/codes/Mux2to1.v" \
+"../../../../../arm_project_TBOk_synthesisProblem/arm_project/arm_project/ARMProject/codes/RegFile.v" \
+"../../../../../arm_project_TBOk_synthesisProblem/arm_project/arm_project/ARMProject/codes/ID_Stage.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

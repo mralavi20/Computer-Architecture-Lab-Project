@@ -1,0 +1,93 @@
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: D:/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto 02c960e9e7a64bafbdf1242535ce2f6a --incr --debug typical --relax --mt 2 -L xil_defaultlib -L xlslice_v1_0_1 -L dist_mem_gen_v8_0_12 -L xlconstant_v1_1_5 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot TB_behav xil_defaultlib.TB xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage.v" Line 1. Module EXE_Stage doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Mux4to1.v" Line 1. Module Mux4to1 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Mux4to1.v" Line 1. Module Mux4to1 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Val2Generate.v" Line 1. Module Val2Generate doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/ALU.v" Line 1. Module ALU doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Adder.v" Line 1. Module Adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/EX_Stage_Reg.v" Line 2. Module EXE_Stage_Reg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/HazardUnit.v" Line 1. Module HazardUnit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/ID_Stage.v" Line 1. Module ID_Stage doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/ControlUnit.v" Line 1. Module ControlUnit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/ConditionCheck.v" Line 1. Module ConditionCheck doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Mux2to1.v" Line 1. Module Mux2to1(N=9) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Mux2to1.v" Line 1. Module Mux2to1(N=4) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/RegFile.v" Line 1. Module RegisterFile doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/ID_Stage_Reg.v" Line 2. Module ID_Stage_Reg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/IF_Stage.v" Line 1. Module IF_Stage doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Adder.v" Line 1. Module Adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/RegisterPosEdge.v" Line 1. Module RegisterPosEdge doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Mux2to1.v" Line 1. Module Mux2to1 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/IF_Stage_Reg.v" Line 1. Module IF_Stage_Reg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/MEM_Stage_Reg.v" Line 2. Module MEM_Stage_Reg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/StatusRegister.v" Line 2. Module StatusRegister doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/WB_Stage.v" Line 2. Module WB_Stage doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Asus/Desktop/New folder/Arm_final/arm_final_final - Copy - Copy/codes/Mux2to1.v" Line 1. Module Mux2to1 doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling package ieee.numeric_std
+Compiling package ieee.math_real
+Compiling module xil_defaultlib.Mux4to1
+Compiling module xil_defaultlib.Val2Generate
+Compiling module xil_defaultlib.ALU
+Compiling module xil_defaultlib.Adder
+Compiling module xil_defaultlib.EXE_Stage
+Compiling module xil_defaultlib.design_1_EXE_Stage_0_0
+Compiling module xil_defaultlib.EXE_Stage_Reg
+Compiling module xil_defaultlib.design_1_EXE_Stage_Reg_0_0
+Compiling module xil_defaultlib.ForwardingUnit
+Compiling module xil_defaultlib.design_1_ForwardingUnit_0_0
+Compiling module xil_defaultlib.HazardUnit
+Compiling module xil_defaultlib.design_1_HazardUnit_0_0
+Compiling module xil_defaultlib.ControlUnit
+Compiling module xil_defaultlib.ConditionCheck
+Compiling module xil_defaultlib.Mux2to1(N=9)
+Compiling module xil_defaultlib.Mux2to1(N=4)
+Compiling module xil_defaultlib.RegisterFile
+Compiling module xil_defaultlib.ID_Stage
+Compiling module xil_defaultlib.design_1_ID_Stage_0_0
+Compiling module xil_defaultlib.ID_Stage_Reg
+Compiling module xil_defaultlib.design_1_ID_Stage_Reg_0_0
+Compiling module xil_defaultlib.RegisterPosEdge
+Compiling module xil_defaultlib.Mux2to1
+Compiling module xil_defaultlib.IF_Stage
+Compiling module xil_defaultlib.design_1_IF_Stage_0_0
+Compiling module xil_defaultlib.IF_Stage_Reg
+Compiling module xil_defaultlib.design_1_IF_Stage_Reg_0_0
+Compiling module xil_defaultlib.MEM_Stage_Reg
+Compiling module xil_defaultlib.design_1_MEM_Stage_Reg_0_0
+Compiling module xil_defaultlib.StatusRegister
+Compiling module xil_defaultlib.design_1_StatusRegister_0_0
+Compiling module xil_defaultlib.WB_Stage
+Compiling module xil_defaultlib.design_1_WB_Stage_0_0
+Compiling architecture behavioral of entity xil_defaultlib.debouncer [debouncer_default]
+Compiling module xil_defaultlib.design_1_debouncer_0_0
+Compiling module dist_mem_gen_v8_0_12.dist_mem_gen_v8_0_12(C_FAMILY="z...
+Compiling module xil_defaultlib.design_1_dist_mem_gen_0_0
+Compiling module dist_mem_gen_v8_0_12.dist_mem_gen_v8_0_12(C_FAMILY="z...
+Compiling module xil_defaultlib.design_1_dist_mem_gen_2_0
+Compiling module xil_defaultlib.design_1_ila_0_0
+Compiling module xil_defaultlib.design_1_vio_0_0
+Compiling module xlconstant_v1_1_5.xlconstant_v1_1_5_xlconstant(CON...
+Compiling module xil_defaultlib.design_1_xlconstant_0_0
+Compiling module xlconstant_v1_1_5.xlconstant_v1_1_5_xlconstant(CON...
+Compiling module xil_defaultlib.design_1_xlconstant_1_0
+Compiling module xlslice_v1_0_1.xlslice_v1_0_1_xlslice(DIN_FROM=...
+Compiling module xil_defaultlib.design_1_xlslice_0_0
+Compiling module xil_defaultlib.design_1_xlslice_1_0
+Compiling module xil_defaultlib.design_1
+Compiling module xil_defaultlib.design_1_wrapper
+Compiling module xil_defaultlib.TB
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot TB_behav
